@@ -1,0 +1,148 @@
+W1016 02:20:46.753000 378 site-packages/torch/distributed/run.py:766] 
+W1016 02:20:46.753000 378 site-packages/torch/distributed/run.py:766] *****************************************
+W1016 02:20:46.753000 378 site-packages/torch/distributed/run.py:766] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1016 02:20:46.753000 378 site-packages/torch/distributed/run.py:766] *****************************************
+rows=21339 world=2
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 90.68it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 92.00it/s]
+trainable params: 174,587,904 || all params: 8,365,323,264 || trainable%: 2.0870
+dynamic grad ckpt: threshold=2500 found=True
+steps/epoch=1333 total=2666 warmup=79
+step 20/2666 ep 0.02 lr 2.66e-05 gn 0.714 resp=2.3297 emo=1.3829 prof=0.7034 other=2.3370 tok/s 4985 elapsed 1.5m
+step 40/2666 ep 0.03 lr 5.19e-05 gn 0.688 resp=1.9494 emo=0.3512 prof=0.2717 other=0.0461 tok/s 5064 elapsed 2.8m
+step 60/2666 ep 0.05 lr 7.72e-05 gn 0.568 resp=1.8904 emo=0.2863 prof=0.2515 other=0.0045 tok/s 5174 elapsed 4.2m
+step 80/2666 ep 0.06 lr 1.00e-04 gn 0.614 resp=1.7950 emo=0.2752 prof=0.2516 other=0.0019 tok/s 5126 elapsed 5.6m
+step 100/2666 ep 0.08 lr 1.00e-04 gn 0.538 resp=1.7910 emo=0.2605 prof=0.2516 other=0.0030 tok/s 5117 elapsed 7.1m
+step 120/2666 ep 0.09 lr 9.99e-05 gn 0.657 resp=1.7616 emo=0.2521 prof=0.2431 other=0.0044 tok/s 5061 elapsed 8.6m
+step 140/2666 ep 0.11 lr 9.99e-05 gn 0.534 resp=1.6851 emo=0.2891 prof=0.2324 other=0.0012 tok/s 5055 elapsed 10.1m
+step 160/2666 ep 0.12 lr 9.98e-05 gn 0.562 resp=1.6786 emo=0.2666 prof=0.2355 other=0.0012 tok/s 5043 elapsed 11.6m
+step 180/2666 ep 0.14 lr 9.97e-05 gn 0.586 resp=1.7238 emo=0.2690 prof=0.2236 other=0.0008 tok/s 5057 elapsed 12.9m
+step 200/2666 ep 0.15 lr 9.95e-05 gn 0.620 resp=1.6702 emo=0.2240 prof=0.2103 other=0.0006 tok/s 5062 elapsed 14.3m
+step 220/2666 ep 0.17 lr 9.93e-05 gn 0.579 resp=1.6817 emo=0.2406 prof=0.2072 other=0.0003 tok/s 5051 elapsed 15.8m
+step 240/2666 ep 0.18 lr 9.91e-05 gn 0.522 resp=1.6478 emo=0.1835 prof=0.2377 other=0.0007 tok/s 5060 elapsed 17.2m
+step 260/2666 ep 0.20 lr 9.89e-05 gn 0.533 resp=1.6162 emo=0.2574 prof=0.2213 other=0.0005 tok/s 5067 elapsed 18.6m
+step 280/2666 ep 0.21 lr 9.87e-05 gn 0.550 resp=1.6341 emo=0.1999 prof=0.2078 other=0.0010 tok/s 5058 elapsed 20.0m
+step 300/2666 ep 0.23 lr 9.84e-05 gn 0.563 resp=1.6102 emo=0.2302 prof=0.2041 other=0.0005 tok/s 5046 elapsed 21.5m
+step 320/2666 ep 0.24 lr 9.81e-05 gn 0.503 resp=1.6140 emo=0.2109 prof=0.2093 other=0.0041 tok/s 5020 elapsed 23.1m
+step 340/2666 ep 0.26 lr 9.78e-05 gn 0.540 resp=1.5593 emo=0.1881 prof=0.1911 other=0.0005 tok/s 4997 elapsed 24.6m
+step 360/2666 ep 0.27 lr 9.74e-05 gn 0.511 resp=1.5770 emo=0.2037 prof=0.2065 other=0.0004 tok/s 4987 elapsed 26.0m
+step 380/2666 ep 0.29 lr 9.70e-05 gn 0.519 resp=1.6096 emo=0.1964 prof=0.1790 other=0.0003 tok/s 4970 elapsed 27.7m
+step 400/2666 ep 0.30 lr 9.66e-05 gn 0.460 resp=1.5388 emo=0.2084 prof=0.1965 other=0.0038 tok/s 4962 elapsed 29.3m
+step 420/2666 ep 0.32 lr 9.62e-05 gn 0.547 resp=1.5585 emo=0.2002 prof=0.1971 other=0.0002 tok/s 4963 elapsed 30.8m
+step 440/2666 ep 0.33 lr 9.57e-05 gn 0.474 resp=1.5759 emo=0.1857 prof=0.2136 other=0.0003 tok/s 4972 elapsed 32.3m
+step 460/2666 ep 0.35 lr 9.53e-05 gn 0.454 resp=1.5899 emo=0.2123 prof=0.1933 other=0.0008 tok/s 4971 elapsed 33.8m
+step 480/2666 ep 0.36 lr 9.48e-05 gn 0.560 resp=1.5219 emo=0.2042 prof=0.1990 other=0.0004 tok/s 4967 elapsed 35.4m
+step 500/2666 ep 0.38 lr 9.42e-05 gn 0.529 resp=1.5560 emo=0.1992 prof=0.1974 other=0.0002 tok/s 4965 elapsed 37.0m
+step 520/2666 ep 0.39 lr 9.37e-05 gn 0.457 resp=1.5732 emo=0.1935 prof=0.1854 other=0.0020 tok/s 4975 elapsed 38.3m
+step 540/2666 ep 0.41 lr 9.31e-05 gn 0.466 resp=1.6141 emo=0.1920 prof=0.1894 other=0.0004 tok/s 4978 elapsed 39.7m
+step 560/2666 ep 0.42 lr 9.25e-05 gn 0.511 resp=1.5174 emo=0.2115 prof=0.1819 other=0.0023 tok/s 4972 elapsed 41.3m
+step 580/2666 ep 0.44 lr 9.19e-05 gn 0.505 resp=1.5448 emo=0.1995 prof=0.1883 other=0.0001 tok/s 4967 elapsed 42.8m
+step 600/2666 ep 0.45 lr 9.13e-05 gn 0.484 resp=1.5514 emo=0.1870 prof=0.1980 other=0.0001 tok/s 4967 elapsed 44.2m
+step 620/2666 ep 0.47 lr 9.06e-05 gn 0.503 resp=1.5088 emo=0.1814 prof=0.1811 other=0.0002 tok/s 4978 elapsed 45.6m
+step 640/2666 ep 0.48 lr 9.00e-05 gn 0.553 resp=1.5106 emo=0.1933 prof=0.1770 other=0.0002 tok/s 4978 elapsed 47.0m
+step 660/2666 ep 0.50 lr 8.93e-05 gn 0.480 resp=1.5011 emo=0.2101 prof=0.1778 other=0.0002 tok/s 4982 elapsed 48.4m
+saved /public/home/xinghanrui/ec2/runs/r1_lf/ckpt_step666_ep0.50
+step 680/2666 ep 0.51 lr 8.85e-05 gn 0.504 resp=1.4855 emo=0.1911 prof=0.1938 other=0.0003 tok/s 4981 elapsed 49.8m
+step 700/2666 ep 0.53 lr 8.78e-05 gn 0.476 resp=1.5371 emo=0.1879 prof=0.1770 other=0.0001 tok/s 4982 elapsed 51.2m
+step 720/2666 ep 0.54 lr 8.70e-05 gn 0.502 resp=1.4846 emo=0.1922 prof=0.1724 other=0.0002 tok/s 4979 elapsed 52.7m
+step 740/2666 ep 0.56 lr 8.63e-05 gn 0.558 resp=1.5163 emo=0.2058 prof=0.1810 other=0.0015 tok/s 4978 elapsed 54.1m
+step 760/2666 ep 0.57 lr 8.55e-05 gn 0.492 resp=1.4770 emo=0.2107 prof=0.1714 other=0.0015 tok/s 4974 elapsed 55.6m
+step 780/2666 ep 0.59 lr 8.47e-05 gn 0.486 resp=1.4906 emo=0.2112 prof=0.1785 other=0.0003 tok/s 4968 elapsed 57.2m
+step 800/2666 ep 0.60 lr 8.38e-05 gn 0.449 resp=1.4958 emo=0.1903 prof=0.1722 other=0.0013 tok/s 4970 elapsed 58.6m
+step 820/2666 ep 0.62 lr 8.30e-05 gn 0.428 resp=1.4713 emo=0.1775 prof=0.1872 other=0.0040 tok/s 4962 elapsed 60.2m
+step 840/2666 ep 0.63 lr 8.21e-05 gn 0.518 resp=1.5045 emo=0.1733 prof=0.1684 other=0.0001 tok/s 4966 elapsed 61.6m
+step 860/2666 ep 0.65 lr 8.12e-05 gn 0.448 resp=1.4875 emo=0.1804 prof=0.1797 other=0.0005 tok/s 4969 elapsed 63.1m
+step 880/2666 ep 0.66 lr 8.03e-05 gn 0.475 resp=1.5022 emo=0.1813 prof=0.1701 other=0.0074 tok/s 4962 elapsed 64.7m
+step 900/2666 ep 0.68 lr 7.94e-05 gn 0.487 resp=1.4758 emo=0.1786 prof=0.1655 other=0.0001 tok/s 4967 elapsed 66.1m
+step 920/2666 ep 0.69 lr 7.85e-05 gn 0.462 resp=1.4736 emo=0.1665 prof=0.1705 other=0.0001 tok/s 4967 elapsed 67.5m
+step 940/2666 ep 0.71 lr 7.76e-05 gn 0.523 resp=1.4712 emo=0.1807 prof=0.1726 other=0.0001 tok/s 4964 elapsed 69.0m
+step 960/2666 ep 0.72 lr 7.66e-05 gn 0.517 resp=1.4692 emo=0.1550 prof=0.1669 other=0.0001 tok/s 4969 elapsed 70.3m
+step 980/2666 ep 0.74 lr 7.56e-05 gn 0.527 resp=1.4859 emo=0.1587 prof=0.1706 other=0.0000 tok/s 4973 elapsed 71.7m
+step 1000/2666 ep 0.75 lr 7.47e-05 gn 0.462 resp=1.4730 emo=0.1968 prof=0.1695 other=0.0003 tok/s 4976 elapsed 73.2m
+step 1020/2666 ep 0.77 lr 7.37e-05 gn 0.517 resp=1.4645 emo=0.1966 prof=0.1591 other=0.0001 tok/s 4977 elapsed 74.7m
+step 1040/2666 ep 0.78 lr 7.27e-05 gn 0.520 resp=1.4767 emo=0.1957 prof=0.1863 other=0.0001 tok/s 4980 elapsed 76.0m
+step 1060/2666 ep 0.80 lr 7.17e-05 gn 0.473 resp=1.4569 emo=0.1497 prof=0.1696 other=0.0001 tok/s 4986 elapsed 77.4m
+step 1080/2666 ep 0.81 lr 7.07e-05 gn 0.476 resp=1.4788 emo=0.2071 prof=0.1731 other=0.0016 tok/s 4990 elapsed 78.7m
+step 1100/2666 ep 0.83 lr 6.96e-05 gn 0.472 resp=1.4901 emo=0.1810 prof=0.1665 other=0.0002 tok/s 4992 elapsed 80.2m
+step 1120/2666 ep 0.84 lr 6.86e-05 gn 0.517 resp=1.4477 emo=0.1917 prof=0.1663 other=0.0002 tok/s 4999 elapsed 81.5m
+step 1140/2666 ep 0.86 lr 6.75e-05 gn 0.491 resp=1.4771 emo=0.1899 prof=0.1562 other=0.0002 tok/s 5001 elapsed 82.9m
+step 1160/2666 ep 0.87 lr 6.65e-05 gn 0.478 resp=1.4824 emo=0.1577 prof=0.1670 other=0.0001 tok/s 5003 elapsed 84.3m
+step 1180/2666 ep 0.89 lr 6.54e-05 gn 0.536 resp=1.4616 emo=0.1835 prof=0.1566 other=0.0001 tok/s 5003 elapsed 85.7m
+step 1200/2666 ep 0.90 lr 6.44e-05 gn 0.539 resp=1.4922 emo=0.1414 prof=0.1768 other=0.0011 tok/s 5002 elapsed 87.1m
+step 1220/2666 ep 0.92 lr 6.33e-05 gn 0.510 resp=1.4285 emo=0.1601 prof=0.1581 other=0.0005 tok/s 5003 elapsed 88.5m
+step 1240/2666 ep 0.93 lr 6.22e-05 gn 0.495 resp=1.4529 emo=0.1662 prof=0.1558 other=0.0001 tok/s 5004 elapsed 89.9m
+step 1260/2666 ep 0.95 lr 6.11e-05 gn 0.533 resp=1.3977 emo=0.1569 prof=0.1609 other=0.0006 tok/s 5007 elapsed 91.2m
+step 1280/2666 ep 0.96 lr 6.00e-05 gn 0.539 resp=1.4497 emo=0.1788 prof=0.1597 other=0.0009 tok/s 5009 elapsed 92.7m
+step 1300/2666 ep 0.98 lr 5.90e-05 gn 0.489 resp=1.4705 emo=0.1991 prof=0.1607 other=0.0002 tok/s 5013 elapsed 93.9m
+step 1320/2666 ep 0.99 lr 5.79e-05 gn 0.556 resp=1.4968 emo=0.1517 prof=0.1462 other=0.0001 tok/s 5019 elapsed 95.2m
+saved /public/home/xinghanrui/ec2/runs/r1_lf/ckpt_step1333_ep1.00
+step 1340/2666 ep 1.01 lr 5.68e-05 gn 0.460 resp=1.3405 emo=0.1331 prof=0.1457 other=0.0001 tok/s 5016 elapsed 96.7m
+step 1360/2666 ep 1.02 lr 5.57e-05 gn 0.577 resp=1.2374 emo=0.1198 prof=0.1546 other=0.0001 tok/s 5011 elapsed 98.2m
+step 1380/2666 ep 1.04 lr 5.46e-05 gn 0.536 resp=1.2405 emo=0.1253 prof=0.1545 other=0.0000 tok/s 5009 elapsed 99.6m
+step 1400/2666 ep 1.05 lr 5.35e-05 gn 0.536 resp=1.2862 emo=0.0952 prof=0.1477 other=0.0001 tok/s 5011 elapsed 101.0m
+step 1420/2666 ep 1.07 lr 5.24e-05 gn 0.549 resp=1.2697 emo=0.1194 prof=0.1441 other=0.0000 tok/s 5011 elapsed 102.5m
+step 1440/2666 ep 1.08 lr 5.13e-05 gn 0.580 resp=1.2658 emo=0.1209 prof=0.1405 other=0.0000 tok/s 5012 elapsed 103.9m
+step 1460/2666 ep 1.10 lr 5.02e-05 gn 0.551 resp=1.2960 emo=0.1063 prof=0.1549 other=0.0000 tok/s 5016 elapsed 105.2m
+step 1480/2666 ep 1.11 lr 4.91e-05 gn 0.622 resp=1.2523 emo=0.1043 prof=0.1446 other=0.0001 tok/s 5017 elapsed 106.6m
+step 1500/2666 ep 1.13 lr 4.81e-05 gn 0.566 resp=1.2749 emo=0.1235 prof=0.1529 other=0.0006 tok/s 5016 elapsed 108.0m
+step 1520/2666 ep 1.14 lr 4.70e-05 gn 0.603 resp=1.2245 emo=0.1134 prof=0.1441 other=0.0000 tok/s 5020 elapsed 109.4m
+step 1540/2666 ep 1.16 lr 4.59e-05 gn 0.654 resp=1.2263 emo=0.1359 prof=0.1448 other=0.0001 tok/s 5023 elapsed 110.7m
+step 1560/2666 ep 1.17 lr 4.48e-05 gn 0.597 resp=1.2315 emo=0.1333 prof=0.1391 other=0.0000 tok/s 5020 elapsed 112.2m
+step 1580/2666 ep 1.19 lr 4.38e-05 gn 0.598 resp=1.2529 emo=0.1385 prof=0.1463 other=0.0030 tok/s 5021 elapsed 113.7m
+step 1600/2666 ep 1.20 lr 4.27e-05 gn 0.580 resp=1.2360 emo=0.1326 prof=0.1409 other=0.0027 tok/s 5022 elapsed 115.1m
+step 1620/2666 ep 1.22 lr 4.17e-05 gn 0.564 resp=1.2735 emo=0.1095 prof=0.1440 other=0.0000 tok/s 5024 elapsed 116.5m
+step 1640/2666 ep 1.23 lr 4.06e-05 gn 0.646 resp=1.2735 emo=0.1170 prof=0.1382 other=0.0000 tok/s 5025 elapsed 117.9m
+step 1660/2666 ep 1.25 lr 3.96e-05 gn 0.585 resp=1.2182 emo=0.0959 prof=0.1529 other=0.0001 tok/s 5026 elapsed 119.2m
+step 1680/2666 ep 1.26 lr 3.86e-05 gn 0.651 resp=1.2038 emo=0.0932 prof=0.1437 other=0.0001 tok/s 5029 elapsed 120.5m
+step 1700/2666 ep 1.28 lr 3.76e-05 gn 0.580 resp=1.2192 emo=0.1101 prof=0.1387 other=0.0000 tok/s 5031 elapsed 121.9m
+step 1720/2666 ep 1.29 lr 3.66e-05 gn 0.635 resp=1.2280 emo=0.1138 prof=0.1295 other=0.0006 tok/s 5030 elapsed 123.3m
+step 1740/2666 ep 1.31 lr 3.56e-05 gn 0.571 resp=1.2488 emo=0.1216 prof=0.1480 other=0.0000 tok/s 5030 elapsed 124.8m
+step 1760/2666 ep 1.32 lr 3.46e-05 gn 0.610 resp=1.2160 emo=0.1132 prof=0.1398 other=0.0000 tok/s 5027 elapsed 126.3m
+step 1780/2666 ep 1.34 lr 3.36e-05 gn 0.644 resp=1.2166 emo=0.1078 prof=0.1462 other=0.0000 tok/s 5027 elapsed 127.7m
+step 1800/2666 ep 1.35 lr 3.27e-05 gn 0.606 resp=1.2014 emo=0.1005 prof=0.1360 other=0.0000 tok/s 5027 elapsed 129.2m
+step 1820/2666 ep 1.37 lr 3.17e-05 gn 0.733 resp=1.2265 emo=0.1129 prof=0.1306 other=0.0000 tok/s 5027 elapsed 130.7m
+step 1840/2666 ep 1.38 lr 3.08e-05 gn 0.699 resp=1.2441 emo=0.1149 prof=0.1390 other=0.0000 tok/s 5027 elapsed 132.1m
+step 1860/2666 ep 1.40 lr 2.99e-05 gn 0.615 resp=1.2274 emo=0.1052 prof=0.1370 other=0.0001 tok/s 5026 elapsed 133.6m
+step 1880/2666 ep 1.41 lr 2.90e-05 gn 0.710 resp=1.2592 emo=0.1030 prof=0.1348 other=0.0001 tok/s 5027 elapsed 135.0m
+step 1900/2666 ep 1.43 lr 2.81e-05 gn 0.715 resp=1.1906 emo=0.0917 prof=0.1311 other=0.0000 tok/s 5026 elapsed 136.4m
+step 1920/2666 ep 1.44 lr 2.72e-05 gn 0.643 resp=1.1975 emo=0.1129 prof=0.1422 other=0.0000 tok/s 5022 elapsed 138.0m
+step 1940/2666 ep 1.46 lr 2.64e-05 gn 0.589 resp=1.2538 emo=0.1102 prof=0.1310 other=0.0000 tok/s 5024 elapsed 139.4m
+step 1960/2666 ep 1.47 lr 2.56e-05 gn 0.537 resp=1.2302 emo=0.1002 prof=0.1399 other=0.0000 tok/s 5025 elapsed 140.8m
+step 1980/2666 ep 1.49 lr 2.47e-05 gn 0.628 resp=1.2301 emo=0.1190 prof=0.1308 other=0.0003 tok/s 5026 elapsed 142.2m
+step 2000/2666 ep 1.50 lr 2.39e-05 gn 0.634 resp=1.2371 emo=0.1050 prof=0.1497 other=0.0000 tok/s 5030 elapsed 143.5m
+saved /public/home/xinghanrui/ec2/runs/r1_lf/ckpt_step2000_ep1.50
+step 2020/2666 ep 1.52 lr 2.32e-05 gn 0.613 resp=1.2273 emo=0.1207 prof=0.1338 other=0.0000 tok/s 5027 elapsed 145.1m
+step 2040/2666 ep 1.53 lr 2.24e-05 gn 0.529 resp=1.2326 emo=0.0933 prof=0.1335 other=0.0001 tok/s 5031 elapsed 146.4m
+step 2060/2666 ep 1.55 lr 2.16e-05 gn 0.656 resp=1.2114 emo=0.1071 prof=0.1361 other=0.0000 tok/s 5029 elapsed 147.8m
+step 2080/2666 ep 1.56 lr 2.09e-05 gn 0.612 resp=1.1655 emo=0.0955 prof=0.1282 other=0.0008 tok/s 5030 elapsed 149.2m
+step 2100/2666 ep 1.58 lr 2.02e-05 gn 0.632 resp=1.2356 emo=0.1127 prof=0.1425 other=0.0002 tok/s 5028 elapsed 150.8m
+step 2120/2666 ep 1.59 lr 1.95e-05 gn 0.707 resp=1.1979 emo=0.1050 prof=0.1339 other=0.0000 tok/s 5030 elapsed 152.2m
+step 2140/2666 ep 1.61 lr 1.89e-05 gn 0.656 resp=1.1975 emo=0.1099 prof=0.1296 other=0.0001 tok/s 5029 elapsed 153.7m
+step 2160/2666 ep 1.62 lr 1.82e-05 gn 0.669 resp=1.2146 emo=0.0905 prof=0.1430 other=0.0014 tok/s 5028 elapsed 155.2m
+step 2180/2666 ep 1.64 lr 1.76e-05 gn 0.581 resp=1.1896 emo=0.1113 prof=0.1345 other=0.0000 tok/s 5029 elapsed 156.7m
+step 2200/2666 ep 1.65 lr 1.70e-05 gn 0.625 resp=1.2024 emo=0.1189 prof=0.1381 other=0.0012 tok/s 5029 elapsed 158.2m
+step 2220/2666 ep 1.67 lr 1.64e-05 gn 0.740 resp=1.2279 emo=0.0988 prof=0.1285 other=0.0000 tok/s 5029 elapsed 159.7m
+step 2240/2666 ep 1.68 lr 1.59e-05 gn 0.591 resp=1.1986 emo=0.1056 prof=0.1381 other=0.0000 tok/s 5028 elapsed 161.0m
+step 2260/2666 ep 1.70 lr 1.54e-05 gn 0.647 resp=1.2229 emo=0.1017 prof=0.1237 other=0.0000 tok/s 5029 elapsed 162.5m
+step 2280/2666 ep 1.71 lr 1.49e-05 gn 0.627 resp=1.1962 emo=0.1082 prof=0.1306 other=0.0000 tok/s 5028 elapsed 164.0m
+step 2300/2666 ep 1.73 lr 1.44e-05 gn 0.638 resp=1.1587 emo=0.1015 prof=0.1437 other=0.0001 tok/s 5027 elapsed 165.5m
+step 2320/2666 ep 1.74 lr 1.39e-05 gn 0.667 resp=1.2116 emo=0.0980 prof=0.1360 other=0.0001 tok/s 5026 elapsed 167.1m
+step 2340/2666 ep 1.76 lr 1.35e-05 gn 0.684 resp=1.1827 emo=0.0957 prof=0.1351 other=0.0000 tok/s 5026 elapsed 168.5m
+step 2360/2666 ep 1.77 lr 1.31e-05 gn 0.640 resp=1.2413 emo=0.0964 prof=0.1221 other=0.0011 tok/s 5025 elapsed 170.1m
+step 2380/2666 ep 1.79 lr 1.27e-05 gn 0.751 resp=1.2069 emo=0.1029 prof=0.1337 other=0.0000 tok/s 5024 elapsed 171.5m
+step 2400/2666 ep 1.80 lr 1.23e-05 gn 0.616 resp=1.1757 emo=0.1059 prof=0.1250 other=0.0000 tok/s 5025 elapsed 172.9m
+step 2420/2666 ep 1.82 lr 1.20e-05 gn 0.635 resp=1.2201 emo=0.0942 prof=0.1254 other=0.0000 tok/s 5025 elapsed 174.4m
+step 2440/2666 ep 1.83 lr 1.17e-05 gn 0.655 resp=1.1710 emo=0.0922 prof=0.1297 other=0.0000 tok/s 5028 elapsed 175.6m
+step 2460/2666 ep 1.85 lr 1.14e-05 gn 0.630 resp=1.1847 emo=0.1064 prof=0.1236 other=0.0000 tok/s 5029 elapsed 177.1m
+step 2480/2666 ep 1.86 lr 1.11e-05 gn 0.670 resp=1.1791 emo=0.1025 prof=0.1294 other=0.0000 tok/s 5028 elapsed 178.5m
+step 2500/2666 ep 1.88 lr 1.09e-05 gn 0.668 resp=1.2166 emo=0.1191 prof=0.1251 other=0.0000 tok/s 5026 elapsed 180.1m
+step 2520/2666 ep 1.89 lr 1.07e-05 gn 0.664 resp=1.2068 emo=0.1082 prof=0.1245 other=0.0000 tok/s 5027 elapsed 181.4m
+step 2540/2666 ep 1.91 lr 1.05e-05 gn 0.622 resp=1.2171 emo=0.1130 prof=0.1278 other=0.0000 tok/s 5028 elapsed 182.8m
+step 2560/2666 ep 1.92 lr 1.04e-05 gn 0.663 resp=1.2338 emo=0.1015 prof=0.1297 other=0.0016 tok/s 5029 elapsed 184.2m
+step 2580/2666 ep 1.94 lr 1.02e-05 gn 0.585 resp=1.1714 emo=0.1024 prof=0.1404 other=0.0000 tok/s 5032 elapsed 185.5m
+step 2600/2666 ep 1.95 lr 1.01e-05 gn 0.660 resp=1.2201 emo=0.0954 prof=0.1250 other=0.0000 tok/s 5033 elapsed 186.8m
+step 2620/2666 ep 1.97 lr 1.01e-05 gn 0.713 resp=1.1965 emo=0.0997 prof=0.1274 other=0.0000 tok/s 5034 elapsed 188.2m
+step 2640/2666 ep 1.98 lr 1.00e-05 gn 0.699 resp=1.1836 emo=0.0978 prof=0.1201 other=0.0000 tok/s 5035 elapsed 189.7m
+step 2660/2666 ep 2.00 lr 1.00e-05 gn 0.698 resp=1.1811 emo=0.0856 prof=0.1199 other=0.0000 tok/s 5036 elapsed 191.1m
+saved /public/home/xinghanrui/ec2/runs/r1_lf/ckpt_step2666_ep2.00
+DONE

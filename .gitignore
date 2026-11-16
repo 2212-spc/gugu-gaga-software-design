@@ -1,0 +1,6 @@
+# Model binaries are distributed through GitHub Releases.
+participant/model/*.safetensors
+participant/model/*.part*
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,43 @@
+{
+ "model_path": "/root/work/models/Qwen3-8B",
+ "init_adapter": "/public/home/xinghanrui/ec2/runs/r1_lf/ckpt_step1333_ep1.00",
+ "data": [
+  [
+   "/public/home/xinghanrui/ec2/data/proc/train_pp.jsonl",
+   1
+  ],
+  [
+   "/public/home/xinghanrui/ec2/data/proc/val_trn_pp.jsonl",
+   2
+  ],
+  [
+   "/public/home/xinghanrui/ec2/data/proc/aux_sel_pl.jsonl",
+   1
+  ]
+ ],
+ "out_dir": "/public/home/xinghanrui/ec2/runs/r4_aux",
+ "order": "labels_first",
+ "lr": 5.5e-05,
+ "epochs": 1,
+ "grad_accum": 8,
+ "lora_r": 64,
+ "lora_alpha": 128,
+ "lora_dropout": 0.05,
+ "max_len": 6144,
+ "grad_ckpt": true,
+ "ckpt_threshold": 1500,
+ "log_every": 20,
+ "save_epochs": [
+  0.5,
+  1
+ ],
+ "warmup_ratio": 0.01,
+ "min_lr_ratio": 0.18,
+ "weights": {
+  "resp": 1.0,
+  "emo": 5.0,
+  "prof": 3.0,
+  "other": 0.5
+ },
+ "seed": 43
+}

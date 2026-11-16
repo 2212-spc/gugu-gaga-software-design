@@ -1,0 +1,15 @@
+{
+ "n": 100,
+ "emotion_acc": 0.83,
+ "profile_exact": {
+  "personality_traits": 0.72,
+  "interests": 0.85,
+  "style": 0.76
+ },
+ "profile_exact_mean": 0.7767,
+ "bleu4_char": 0.159,
+ "rougeL_char": 0.2801,
+ "hyp_len_mean": 202.8,
+ "ref_len_mean": 211.0
+}
+{'rounds': 100, 'average_latency_ms': 1248.072442, 'median_latency_ms': 883.706305, 'p95_latency_ms': 3715.884076, 'max_latency_ms': 5503.30504, 'parse_failure_count': 0}

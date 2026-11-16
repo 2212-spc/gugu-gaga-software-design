@@ -1,0 +1,36 @@
+{
+ "backend": "openai_compatible",
+ "model_path": "./model",
+ "trust_remote_code": false,
+ "device_map": "auto",
+ "torch_dtype": "auto",
+ "base_url": "http://127.0.0.1:8000/v1",
+ "api_model": "model",
+ "api_key": "",
+ "request_timeout_seconds": 600,
+ "api_options": {
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  }
+ },
+ "generation": {
+  "max_new_tokens": 768,
+  "do_sample": false,
+  "temperature": 1.0,
+  "top_p": 1.0
+ },
+ "decoding": {
+  "mode": "greedy",
+  "n": 6,
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "seed": 1,
+  "profile_taus": {
+   "personality_traits": 0.7,
+   "interests": 0.7,
+   "style": 0.8
+  }
+ },
+ "performance_rounds": 100,
+ "hardware_label": "2x NVIDIA RTX 4090 24GB (official eval)"
+}

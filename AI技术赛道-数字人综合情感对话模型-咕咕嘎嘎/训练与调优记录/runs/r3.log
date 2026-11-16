@@ -1,0 +1,69 @@
+rows=21339 world=1
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 89.51it/s]
+trainable params: 174,587,904 || all params: 8,365,323,264 || trainable%: 2.0870
+dynamic grad ckpt: threshold=1200 found=True
+steps/epoch=1333 total=2666 warmup=79
+step 20/2666 ep 0.02 lr 2.66e-05 gn 0.791 resp=2.3604 emo=0.6213 prof=0.6875 other=0.4309 tok/s 2630 elapsed 2.9m
+step 40/2666 ep 0.03 lr 5.19e-05 gn 0.694 resp=1.9483 emo=0.3522 prof=0.2732 other=0.0057 tok/s 2646 elapsed 5.4m
+step 60/2666 ep 0.05 lr 7.72e-05 gn 0.591 resp=1.8912 emo=0.2922 prof=0.2489 other=0.0007 tok/s 2649 elapsed 8.1m
+step 80/2666 ep 0.06 lr 1.00e-04 gn 0.589 resp=1.7973 emo=0.2815 prof=0.2500 other=0.0002 tok/s 2648 elapsed 10.9m
+step 100/2666 ep 0.08 lr 1.00e-04 gn 0.546 resp=1.7928 emo=0.2605 prof=0.2498 other=0.0006 tok/s 2646 elapsed 13.7m
+step 120/2666 ep 0.09 lr 9.99e-05 gn 0.657 resp=1.7611 emo=0.2473 prof=0.2414 other=0.0006 tok/s 2646 elapsed 16.5m
+step 140/2666 ep 0.11 lr 9.99e-05 gn 0.541 resp=1.6843 emo=0.2905 prof=0.2323 other=0.0004 tok/s 2646 elapsed 19.3m
+step 160/2666 ep 0.12 lr 9.98e-05 gn 0.557 resp=1.6787 emo=0.2641 prof=0.2320 other=0.0003 tok/s 2561 elapsed 22.8m
+step 180/2666 ep 0.14 lr 9.97e-05 gn 0.580 resp=1.7231 emo=0.2667 prof=0.2209 other=0.0002 tok/s 2389 elapsed 27.4m
+step 200/2666 ep 0.15 lr 9.95e-05 gn 0.611 resp=1.6693 emo=0.2207 prof=0.2097 other=0.0002 tok/s 2404 elapsed 30.0m
+step 220/2666 ep 0.17 lr 9.93e-05 gn 0.526 resp=1.6805 emo=0.2439 prof=0.2075 other=0.0002 tok/s 2422 elapsed 32.9m
+step 240/2666 ep 0.18 lr 9.91e-05 gn 0.527 resp=1.6488 emo=0.1846 prof=0.2341 other=0.0008 tok/s 2319 elapsed 37.4m
+step 260/2666 ep 0.20 lr 9.89e-05 gn 0.494 resp=1.6193 emo=0.2515 prof=0.2208 other=0.0001 tok/s 2203 elapsed 42.8m
+step 280/2666 ep 0.21 lr 9.87e-05 gn 0.572 resp=1.6372 emo=0.2052 prof=0.2070 other=0.0003 tok/s 2156 elapsed 47.0m
+step 300/2666 ep 0.23 lr 9.84e-05 gn 0.554 resp=1.6120 emo=0.2293 prof=0.2063 other=0.0002 tok/s 2077 elapsed 52.2m
+step 320/2666 ep 0.24 lr 9.81e-05 gn 0.504 resp=1.6148 emo=0.2105 prof=0.2088 other=0.0021 tok/s 2100 elapsed 55.2m
+step 340/2666 ep 0.26 lr 9.78e-05 gn 0.530 resp=1.5609 emo=0.1931 prof=0.1886 other=0.0002 tok/s 2125 elapsed 57.8m
+step 360/2666 ep 0.27 lr 9.74e-05 gn 0.500 resp=1.5775 emo=0.2023 prof=0.2039 other=0.0002 tok/s 2149 elapsed 60.4m
+step 380/2666 ep 0.29 lr 9.70e-05 gn 0.505 resp=1.6102 emo=0.2004 prof=0.1756 other=0.0002 tok/s 2172 elapsed 63.5m
+step 400/2666 ep 0.30 lr 9.66e-05 gn 0.458 resp=1.5398 emo=0.2101 prof=0.1966 other=0.0037 tok/s 2192 elapsed 66.4m
+step 420/2666 ep 0.32 lr 9.62e-05 gn 0.544 resp=1.5599 emo=0.1971 prof=0.1973 other=0.0001 tok/s 2160 elapsed 70.8m
+step 440/2666 ep 0.33 lr 9.57e-05 gn 0.472 resp=1.5760 emo=0.1754 prof=0.2126 other=0.0001 tok/s 2129 elapsed 75.3m
+step 460/2666 ep 0.35 lr 9.53e-05 gn 0.466 resp=1.5914 emo=0.2203 prof=0.1926 other=0.0005 tok/s 2106 elapsed 79.7m
+step 480/2666 ep 0.36 lr 9.48e-05 gn 0.552 resp=1.5234 emo=0.2029 prof=0.1998 other=0.0019 tok/s 2094 elapsed 84.1m
+step 500/2666 ep 0.38 lr 9.42e-05 gn 0.530 resp=1.5575 emo=0.1988 prof=0.1961 other=0.0001 tok/s 2083 elapsed 88.2m
+step 520/2666 ep 0.39 lr 9.37e-05 gn 0.454 resp=1.5734 emo=0.1927 prof=0.1866 other=0.0001 tok/s 2099 elapsed 90.8m
+step 540/2666 ep 0.41 lr 9.31e-05 gn 0.467 resp=1.6148 emo=0.1936 prof=0.1846 other=0.0001 tok/s 2080 elapsed 95.1m
+step 560/2666 ep 0.42 lr 9.25e-05 gn 0.508 resp=1.5189 emo=0.2072 prof=0.1799 other=0.0001 tok/s 2024 elapsed 101.5m
+step 580/2666 ep 0.44 lr 9.19e-05 gn 0.501 resp=1.5447 emo=0.1982 prof=0.1849 other=0.0001 tok/s 1976 elapsed 107.5m
+step 600/2666 ep 0.45 lr 9.13e-05 gn 0.483 resp=1.5522 emo=0.1794 prof=0.1951 other=0.0003 tok/s 1934 elapsed 113.6m
+step 620/2666 ep 0.47 lr 9.06e-05 gn 0.491 resp=1.5092 emo=0.1848 prof=0.1814 other=0.0003 tok/s 1896 elapsed 119.7m
+step 640/2666 ep 0.48 lr 9.00e-05 gn 0.537 resp=1.5094 emo=0.1953 prof=0.1736 other=0.0001 tok/s 1862 elapsed 125.7m
+step 660/2666 ep 0.50 lr 8.93e-05 gn 0.497 resp=1.5019 emo=0.2056 prof=0.1762 other=0.0002 tok/s 1831 elapsed 131.8m
+saved /public/home/xinghanrui/ec2/runs/r3_rf/ckpt_step666_ep0.50
+W1016 05:05:40.657000 3180 site-packages/torch/distributed/elastic/agent/server/api.py:719] Received 15 death signal, shutting down workers
+W1016 05:05:40.659000 3180 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 3247 closing signal SIGTERM
+Traceback (most recent call last):
+  File "/opt/conda/bin/torchrun", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in main
+    run(args)
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/run.py", line 883, in run
+    elastic_launch(
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 139, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 261, in launch_agent
+    result = agent.run()
+             ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/elastic/metrics/api.py", line 138, in wrapper
+    result = f(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 711, in run
+    result = self._invoke_run(role)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 870, in _invoke_run
+    time.sleep(monitor_interval)
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 84, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 3180 got signal: 15

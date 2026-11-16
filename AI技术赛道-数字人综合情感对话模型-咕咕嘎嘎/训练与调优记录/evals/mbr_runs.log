@@ -1,0 +1,19 @@
+ok
+ok
+ok
+ok
+ok
+ok
+== mbr_all_chrf
+ "emotion_acc": 0.7939233817701453, "prof_personality_traits_exact": 0.6591809775429326, "prof_interests_exact": 0.8586525759577279, "prof_style_exact": 0.5746367239101717, "prof_mean_exact": 0.6974900924702774, "bleu4_corpus_char": 0.1726610800228866, "rougeL_f_char": 0.3226077289647342, "len_hyp_mean": 158.39498018494055,
+== mbr_emo
+ "emotion_acc": 0.7939233817701453, "prof_personality_traits_exact": 0.665785997357992, "prof_interests_exact": 0.8494055482166446, "prof_style_exact": 0.5535006605019815, "prof_mean_exact": 0.6895640686922061, "bleu4_corpus_char": 0.16309697473033552, "rougeL_f_char": 0.31600305875246343, "len_hyp_mean": 153.64068692206078,
+== mbr_prof
+ "emotion_acc": 0.7912813738441216, "prof_personality_traits_exact": 0.6591809775429326, "prof_interests_exact": 0.8586525759577279, "prof_style_exact": 0.5746367239101717, "prof_mean_exact": 0.6974900924702774, "bleu4_corpus_char": 0.16309697473033552, "rougeL_f_char": 0.31600305875246343, "len_hyp_mean": 153.64068692206078,
+== mbr_resp_chrf
+ "emotion_acc": 0.7912813738441216, "prof_personality_traits_exact": 0.665785997357992, "prof_interests_exact": 0.8494055482166446, "prof_style_exact": 0.5535006605019815, "prof_mean_exact": 0.6895640686922061, "bleu4_corpus_char": 0.1726610800228866, "rougeL_f_char": 0.3226077289647342, "len_hyp_mean": 158.39498018494055,
+== mbr_resp_chrf_nog
+ "emotion_acc": 0.7912813738441216, "prof_personality_traits_exact": 0.665785997357992, "prof_interests_exact": 0.8494055482166446, "prof_style_exact": 0.5535006605019815, "prof_mean_exact": 0.6895640686922061, "bleu4_corpus_char": 0.16865739548428724, "rougeL_f_char": 0.3192656889649417, "len_hyp_mean": 157.7014531043593,
+== mbr_profjac
+ "emotion_acc": 0.7912813738441216, "prof_personality_traits_exact": 0.6499339498018494, "prof_interests_exact": 0.8560105680317041, "prof_style_exact": 0.5759577278731837, "prof_mean_exact": 0.693967415235579, "bleu4_corpus_char": 0.16309697473033552, "rougeL_f_char": 0.31600305875246343, "len_hyp_mean": 153.64068692206078,
+ALLDONE

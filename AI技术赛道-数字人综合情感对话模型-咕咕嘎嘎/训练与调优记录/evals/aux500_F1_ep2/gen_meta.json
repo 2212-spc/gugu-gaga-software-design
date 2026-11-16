@@ -1,0 +1,23 @@
+{
+ "n": 500,
+ "gen_seconds": 270.2240459918976,
+ "emo_order": [
+  "pride",
+  "loneliness",
+  "disgust",
+  "fear",
+  "gratitude",
+  "helplessness",
+  "anger",
+  "mixed",
+  "sadness",
+  "care",
+  "neutral",
+  "surprise",
+  "shame",
+  "joy",
+  "anxiety",
+  "relaxed"
+ ],
+ "lora": null
+}

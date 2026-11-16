@@ -1,0 +1,156 @@
+{
+ "backend": "openai_compatible",
+ "model_path": "./model",
+ "trust_remote_code": false,
+ "device_map": "auto",
+ "torch_dtype": "auto",
+ "base_url": "http://127.0.0.1:8000/v1",
+ "api_model": "model",
+ "api_key": "",
+ "request_timeout_seconds": 600,
+ "api_options": {
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "response_format": {
+   "type": "json_schema",
+   "json_schema": {
+    "name": "companion_prediction",
+    "schema": {
+     "type": "object",
+     "properties": {
+      "emotion_label": {
+       "type": "string",
+       "enum": [
+        "joy",
+        "gratitude",
+        "relaxed",
+        "care",
+        "pride",
+        "neutral",
+        "surprise",
+        "mixed",
+        "sadness",
+        "loneliness",
+        "anxiety",
+        "anger",
+        "fear",
+        "disgust",
+        "shame",
+        "helplessness"
+       ]
+      },
+      "user_profile": {
+       "type": "object",
+       "properties": {
+        "personality_traits": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "enum": [
+           "extroverted",
+           "introverted",
+           "open",
+           "conservative",
+           "high_conscientiousness",
+           "casual",
+           "agreeable",
+           "assertive",
+           "emotionally_stable",
+           "sensitive"
+          ]
+         },
+         "maxItems": 3
+        },
+        "interests": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "enum": [
+           "study_exam",
+           "programming_technology",
+           "reading_writing",
+           "film_animation",
+           "music",
+           "games",
+           "sports_fitness",
+           "travel_outdoor",
+           "pets",
+           "social",
+           "career_development",
+           "art_design"
+          ]
+         },
+         "maxItems": 3
+        },
+        "style": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "enum": [
+           "brief",
+           "detailed",
+           "colloquial",
+           "formal",
+           "direct",
+           "indirect",
+           "humorous",
+           "rational",
+           "high_emotional_expression",
+           "low_emotional_expression",
+           "emoji_user"
+          ]
+         },
+         "maxItems": 3
+        }
+       },
+       "required": [
+        "personality_traits",
+        "interests",
+        "style"
+       ],
+       "additionalProperties": false
+      },
+      "response_text": {
+       "type": "string"
+      },
+      "memory_refs": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       },
+       "maxItems": 0
+      }
+     },
+     "required": [
+      "emotion_label",
+      "user_profile",
+      "response_text",
+      "memory_refs"
+     ],
+     "additionalProperties": false
+    }
+   }
+  }
+ },
+ "generation": {
+  "max_new_tokens": 768,
+  "do_sample": false,
+  "temperature": 1.0,
+  "top_p": 1.0
+ },
+ "decoding": {
+  "mode": "greedy",
+  "n": 6,
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "seed": 1,
+  "profile_taus": {
+   "personality_traits": 0.8,
+   "interests": 0.55,
+   "style": 0.8
+  }
+ },
+ "performance_rounds": 100,
+ "hardware_label": "2x NVIDIA RTX 4090 24GB (official eval)"
+}

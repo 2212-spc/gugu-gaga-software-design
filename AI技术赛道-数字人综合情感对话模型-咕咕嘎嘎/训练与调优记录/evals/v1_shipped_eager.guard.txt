@@ -1,0 +1,1 @@
+guard fired on 35 samples; raw chars saved 29664

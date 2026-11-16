@@ -1,0 +1,23 @@
+{
+ "n": 757,
+ "gen_seconds": 274.8411977291107,
+ "emo_order": [
+  "pride",
+  "loneliness",
+  "disgust",
+  "fear",
+  "gratitude",
+  "helplessness",
+  "anger",
+  "mixed",
+  "sadness",
+  "care",
+  "neutral",
+  "surprise",
+  "shame",
+  "joy",
+  "anxiety",
+  "relaxed"
+ ],
+ "lora": "runs/r1_lf/ckpt_step1333_ep1.00"
+}

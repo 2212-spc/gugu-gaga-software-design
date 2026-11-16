@@ -1,0 +1,9 @@
+{
+  "repo_id": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "thinking": false,
+  "weights_downloaded": true,
+  "mirror_source": "modelscope",
+  "mirror_revision": "26028140be3ee69b82b1d1450179ab71bb1121b9",
+  "verification_manifest_sha256": "3304cf3f04dd4dc114247414bdc21ba857fe5ca18940d23302f57bdc152121af"
+}

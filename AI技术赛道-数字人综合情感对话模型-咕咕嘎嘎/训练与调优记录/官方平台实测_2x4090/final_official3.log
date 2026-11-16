@@ -1,0 +1,11 @@
+启动 vLLM: /root/participant/./model -> http://127.0.0.1:8000/v1 (TP=2)
+vLLM 日志: /tmp/competition-vllm.XmgLIW.log
+vLLM 已就绪，开始推理测试
+[1/3] test1_000001_t5: 2100.883 ms
+[2/3] test1_000001_t7: 3585.831 ms
+[3/3] test1_000002_t5: 430.156 ms
+PASS: /root/result/submission.jsonl
+PASS: /root/result/performance_report.json
+测试完成: /root/result
+vLLM 日志: /tmp/competition-vllm.XmgLIW.log
+exit=0

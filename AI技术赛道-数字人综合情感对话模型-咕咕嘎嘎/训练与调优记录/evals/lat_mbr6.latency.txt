@@ -1,0 +1,1 @@
+{'rounds': 100, 'average_latency_ms': 3069.706862, 'median_latency_ms': 2235.31978, 'p95_latency_ms': 8512.306889, 'max_latency_ms': 11317.664144, 'parse_failure_count': 2}

@@ -1,0 +1,27 @@
+{
+  "version": "openai_compatible_inference_v2",
+  "timing_scope": "HTTP request+server inference+response decode+parse+validate; server startup excluded",
+  "api_model": "model",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "backend": "openai_compatible",
+  "complete": false,
+  "required_rounds": 100,
+  "rounds": 3,
+  "average_latency_ms": 2038.956806,
+  "median_latency_ms": 2100.88304,
+  "p95_latency_ms": 3585.831096,
+  "min_latency_ms": 430.156283,
+  "max_latency_ms": 3585.831096,
+  "latencies_ms": [
+    2100.88304,
+    3585.831096,
+    430.156283
+  ],
+  "hardware_label": "ai-traininfer-bcbf1455-a451b407-df469cd4c-k7gj4",
+  "test_file_sha256": "194f824a70fcc5a73e05e818eb0968045c165edc0cdf31e197d135103b910ebd",
+  "submission_sha256": "1cab5d8c5e17cae9b313e7db894176000537be847b6daa082603812dbcd625a7",
+  "samples": 3,
+  "parse_failure_count": 0,
+  "parse_failure_ids": [],
+  "request_failure_count": 0
+}

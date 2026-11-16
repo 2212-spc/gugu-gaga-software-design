@@ -1,0 +1,7 @@
+{"model_path": "/root/work/models/Qwen3-8B",
+ "data": [["/public/home/xinghanrui/ec2/data/proc/train_pp.jsonl", 1], ["/public/home/xinghanrui/ec2/data/proc/val_trn_pp.jsonl", 2]],
+ "out_dir": "/public/home/xinghanrui/ec2/runs/r3_rf",
+ "order": "response_first", "lr": 1e-4, "epochs": 2, "grad_accum": 16, "lora_r": 64, "lora_alpha": 128, "lora_dropout": 0.05, "max_len": 6144,
+ "grad_ckpt": true, "ckpt_threshold": 1200,
+ "log_every": 20, "save_epochs": [0.5, 1], "warmup_ratio": 0.03, "min_lr_ratio": 0.1,
+ "weights": {"resp": 1.0, "emo": 5.0, "prof": 3.0, "other": 0.5}, "seed": 42}
