@@ -19,6 +19,7 @@
 ```bash
 gh release download model-v1 --repo 2212-spc/gugu-gaga-software-design --pattern '*.part*' --dir participant/model
 cd participant/model
+sha256sum -c MODEL_PARTS_SHA256SUMS
 for index in 00001 00002 00003 00004 00005; do
     name="model-${index}-of-00005.safetensors"
     cat "${name}".part* > "${name}"

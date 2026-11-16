@@ -1,0 +1,61 @@
+{
+  "release": "model-v1",
+  "part_size_limit": 2000000000,
+  "total_bytes": 16381516776,
+  "assets": [
+    {
+      "name": "model-00001-of-00005.safetensors.part001",
+      "size": 2000000000,
+      "digest": "sha256:64ca399b9d6a80de684937d9118e22c3e1133cd6b7405149a8489d32ff3fd121",
+      "id": 753227426
+    },
+    {
+      "name": "model-00001-of-00005.safetensors.part002",
+      "size": 1996250744,
+      "digest": "sha256:f1379eecdafb15eb460dcba84c206c5ae0824ffa9bd19763c56f390b2e50c299",
+      "id": 753227431
+    },
+    {
+      "name": "model-00002-of-00005.safetensors.part001",
+      "size": 2000000000,
+      "digest": "sha256:d016cc681eedde742252192120848f9bf3ea54b5aad1a0d1bdc9ac980a55efee",
+      "id": 753227424
+    },
+    {
+      "name": "model-00002-of-00005.safetensors.part002",
+      "size": 1993160032,
+      "digest": "sha256:b3a3ce8052a214ff3036d8c26e7a6b03ed3afc209d78d8871efdd44a4aad1fb8",
+      "id": 753232840
+    },
+    {
+      "name": "model-00003-of-00005.safetensors.part001",
+      "size": 2000000000,
+      "digest": "sha256:ec924a132212c6374340bd2b8cfab78a9535d766f31c9ee3c51851d39a214a4a",
+      "id": 753233652
+    },
+    {
+      "name": "model-00003-of-00005.safetensors.part002",
+      "size": 1959604768,
+      "digest": "sha256:99f73c8c7d448f729e5da20ba21abb46c94b6e506b30fabe79fef6a29d61f680",
+      "id": 753234000
+    },
+    {
+      "name": "model-00004-of-00005.safetensors.part001",
+      "size": 2000000000,
+      "digest": "sha256:135147303ad33ee7823a87d982c6a92f9b128e5dc489657549fba3664233b13a",
+      "id": 753239704
+    },
+    {
+      "name": "model-00004-of-00005.safetensors.part002",
+      "size": 1187841392,
+      "digest": "sha256:a44b9a6915b7360ff7982086fd97c3ae7494d1b25f212e84f6c8e6d1d59dd2c4",
+      "id": 753239954
+    },
+    {
+      "name": "model-00005-of-00005.safetensors.part001",
+      "size": 1244659840,
+      "digest": "sha256:20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+      "id": 753239984
+    }
+  ]
+}
