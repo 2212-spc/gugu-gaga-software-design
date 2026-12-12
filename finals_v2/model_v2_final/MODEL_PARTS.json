@@ -1,0 +1,61 @@
+{
+  "release": "model-v2-final",
+  "part_size_limit": 2000000000,
+  "total_bytes": 16381516776,
+  "assets": [
+    {
+      "name": "model-00001-of-00005.safetensors.part001",
+      "size": 2000000000,
+      "digest": "sha256:297c9721bf9270a1efe497b93189974f7155cd5911b5ab1a1515a312ef1cbb16",
+      "id": 870367745
+    },
+    {
+      "name": "model-00001-of-00005.safetensors.part002",
+      "size": 1996250744,
+      "digest": "sha256:a8542db2aa3aab4fb7d96bd9600a78f92d1bc77bfd660fabb7ad9dde2498a161",
+      "id": 870367752
+    },
+    {
+      "name": "model-00002-of-00005.safetensors.part001",
+      "size": 2000000000,
+      "digest": "sha256:69e52cc6bd917f645894a206ff9d61d796996c0e1180ad5378a3f969795418eb",
+      "id": 870367751
+    },
+    {
+      "name": "model-00002-of-00005.safetensors.part002",
+      "size": 1993160032,
+      "digest": "sha256:22a2261de6d83cb6c82139f3fe6de0347a5767b78a4ee5dab55d1521cb800e2e",
+      "id": 870376148
+    },
+    {
+      "name": "model-00003-of-00005.safetensors.part001",
+      "size": 2000000000,
+      "digest": "sha256:d70f24b08aab57419b65ab89560756a02ebdc13551f61d075106b2028ae1e6a1",
+      "id": 870377241
+    },
+    {
+      "name": "model-00003-of-00005.safetensors.part002",
+      "size": 1959604768,
+      "digest": "sha256:7b34c5ff533b4937b84c0c5c0cf81630735c54d347b74a75740b440e564b380b",
+      "id": 870380085
+    },
+    {
+      "name": "model-00004-of-00005.safetensors.part001",
+      "size": 2000000000,
+      "digest": "sha256:c6d00390a141de8a2bae64af9702fadc49afe65bf0a7742064affd2001ac4d03",
+      "id": 870383318
+    },
+    {
+      "name": "model-00004-of-00005.safetensors.part002",
+      "size": 1187841392,
+      "digest": "sha256:a59f73239e7936588ee47a524d5681e06af15fcd2955678d0b34d2fc86d97312",
+      "id": 870385589
+    },
+    {
+      "name": "model-00005-of-00005.safetensors.part001",
+      "size": 1244659840,
+      "digest": "sha256:20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+      "id": 870390041
+    }
+  ]
+}
