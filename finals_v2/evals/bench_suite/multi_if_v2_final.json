@@ -1,0 +1,34 @@
+{
+  "model": "model_v2_final",
+  "elapsed_s": 271.1,
+  "n_conversations": 454,
+  "turns": {
+    "turn_1": {
+      "n": 454,
+      "strict_prompt_ok": 311,
+      "strict_prompt_acc": 0.685,
+      "loose_prompt_ok": 329,
+      "loose_prompt_acc": 0.7247,
+      "strict_inst_acc": 0.7475,
+      "loose_inst_acc": 0.7803
+    },
+    "turn_2": {
+      "n": 454,
+      "strict_prompt_ok": 216,
+      "strict_prompt_acc": 0.4758,
+      "loose_prompt_ok": 234,
+      "loose_prompt_acc": 0.5154,
+      "strict_inst_acc": 0.7284,
+      "loose_inst_acc": 0.75
+    },
+    "turn_3": {
+      "n": 454,
+      "strict_prompt_ok": 136,
+      "strict_prompt_acc": 0.2996,
+      "loose_prompt_ok": 150,
+      "loose_prompt_acc": 0.3304,
+      "strict_inst_acc": 0.7022,
+      "loose_inst_acc": 0.7194
+    }
+  }
+}

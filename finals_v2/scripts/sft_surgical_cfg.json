@@ -1,0 +1,31 @@
+{
+  "model_path": "/mnt/storage/model_v1",
+  "out_dir": "/mnt/storage/runs/sft_surgical",
+  "data": [
+    ["/mnt/storage/data/sft_surgical.jsonl", 1.0]
+  ],
+  "order": "labels_first",
+  "randomize_emotion_order": true,
+  "random_ids": true,
+  "weights": {
+    "resp": 1.0,
+    "emo": 3.0,
+    "prof": 2.0,
+    "other": 0.5
+  },
+  "max_len": 2048,
+  "grad_ckpt": true,
+  "ckpt_threshold": 0,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "lr": 2.0e-5,
+  "min_lr_ratio": 0.1,
+  "warmup_ratio": 0.08,
+  "grad_accum": 8,
+  "epochs": 1.5,
+  "save_epochs": [1.0, 1.5],
+  "save_bf16": true,
+  "log_every": 10,
+  "seed": 42
+}

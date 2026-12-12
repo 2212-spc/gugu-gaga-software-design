@@ -1,0 +1,110 @@
+{
+  "reference": {
+    "name": "reference",
+    "n": 100,
+    "avg_len": 214.0,
+    "max_len": 1085,
+    "cliche_rate": 0.05,
+    "end60_cliche_rate": 0.04,
+    "cross_sample_lcs75_rate": 0.02,
+    "markdown_list_rate": 0.18,
+    "user_echo9_rate": 0.08,
+    "end_question_rate": 0.31,
+    "ab_question_rate": 0.1,
+    "distinct_2": 0.4696,
+    "top_skeletons": [
+      {
+        "sim": 0.8,
+        "a": "我就在这儿，陪你待着",
+        "b": "我就在这儿，陪着你乱"
+      },
+      {
+        "sim": 0.8,
+        "a": "我就在这儿，陪着你乱",
+        "b": "我就在这儿，陪你待着"
+      }
+    ]
+  },
+  "model_v1": {
+    "name": "model_v1",
+    "n": 100,
+    "avg_len": 193.9,
+    "max_len": 950,
+    "cliche_rate": 0.04,
+    "end60_cliche_rate": 0.04,
+    "cross_sample_lcs75_rate": 0.11,
+    "markdown_list_rate": 0.15,
+    "user_echo9_rate": 0.13,
+    "end_question_rate": 0.37,
+    "ab_question_rate": 0.11,
+    "distinct_2": 0.4372,
+    "top_skeletons": [
+      {
+        "sim": 1.0,
+        "a": "能感觉到你现在的状态比刚才稳多了",
+        "b": "能感觉到你现在的状态比刚才稳多了"
+      },
+      {
+        "sim": 1.0,
+        "a": "能感觉到你现在的状态比刚才稳多了",
+        "b": "能感觉到你现在的状态比刚才稳多了"
+      },
+      {
+        "sim": 0.923,
+        "a": "我就在这儿听着",
+        "b": "我在这儿听着"
+      },
+      {
+        "sim": 0.923,
+        "a": "我在这儿听着",
+        "b": "我就在这儿听着"
+      },
+      {
+        "sim": 0.875,
+        "a": "你继续说，我听着",
+        "b": "你继续说，我在听"
+      }
+    ]
+  },
+  "model_v2_final": {
+    "name": "model_v2_final",
+    "n": 100,
+    "avg_len": 194.9,
+    "max_len": 1007,
+    "cliche_rate": 0.08,
+    "end60_cliche_rate": 0.08,
+    "cross_sample_lcs75_rate": 0.08,
+    "markdown_list_rate": 0.15,
+    "user_echo9_rate": 0.06,
+    "end_question_rate": 0.29,
+    "ab_question_rate": 0.18,
+    "distinct_2": 0.4457,
+    "top_skeletons": [
+      {
+        "sim": 0.9,
+        "a": "你慢慢说，我在这儿听着",
+        "b": "你慢慢说，我在这儿"
+      },
+      {
+        "sim": 0.9,
+        "a": "你慢慢说，我在这儿",
+        "b": "你慢慢说，我在这儿听着"
+      },
+      {
+        "sim": 0.84,
+        "a": "我就在这儿听着，你不用急，也不用组织语言，想到哪说到哪就好",
+        "b": "我就在这儿听着，不用组织语言，想到哪说到哪"
+      },
+      {
+        "sim": 0.84,
+        "a": "我就在这儿听着，不用组织语言，想到哪说到哪",
+        "b": "我就在这儿听着，你不用急，也不用组织语言，想到哪说到哪就好"
+      },
+      {
+        "sim": 0.8,
+        "a": "今天辛苦了，好好休息",
+        "b": "今天辛苦了，早点休息"
+      }
+    ]
+  }
+}

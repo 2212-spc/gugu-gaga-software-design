@@ -1,0 +1,3216 @@
+{
+  "model": "model_v1",
+  "elapsed_s": 6.6,
+  "eu_n": 200,
+  "eu_emotion_acc": 0.415,
+  "eu_cause_acc": 0.85,
+  "eu_both_acc": 0.36,
+  "eu_parse_fail": 0,
+  "ea_n": 200,
+  "ea_acc": 0.56,
+  "ea_parse_fail": 0,
+  "eu_details": [
+    {
+      "qid": "20",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "5",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "23",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 1,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "10",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "22",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "2",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 1,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "7",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "1",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "8",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "6",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "4",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "3",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "9",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "24",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "21",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "27",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "17",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "18",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 1,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "29",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "25",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "26",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "19",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "11",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "16",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "30",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "13",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "28",
+      "cat": "complex_emotions",
+      "fine": "mixture_of_emotions",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "15",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "32",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "31",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "12",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "14",
+      "cat": "complex_emotions",
+      "fine": "emotion_transition",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "34",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "33",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "41",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "42",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "45",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "37",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "47",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "39",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "44",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "36",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "43",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "40",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "46",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "35",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "38",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "48",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "58",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "55",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "51",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "49",
+      "cat": "complex_emotions",
+      "fine": "unexpected_outcome",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "54",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "53",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "50",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "60",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "52",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "59",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "56",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "57",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "62",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "63",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "64",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "61",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "76",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "77",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "72",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "68",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "67",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "73",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "66",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "74",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "78",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "65",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "70",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "71",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "80",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "69",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "cultural_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "75",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "79",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "82",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 1,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "83",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "92",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "91",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "84",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "86",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "88",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "81",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "87",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "89",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "85",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "sentimental_value",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "90",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "94",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "93",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "95",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "96",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "103",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 1,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "104",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "108",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "106",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "97",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "105",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "107",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "99",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "101",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "98",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "100",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "102",
+      "cat": "personal_beliefs_and_experiences",
+      "fine": "persona",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "109",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 1,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "112",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "111",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "110",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "118",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "119",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "121",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 1,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "124",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "122",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "117",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "116",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "123",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "113",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "120",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "115",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "114",
+      "cat": "emotional_cues",
+      "fine": "vocal_cues",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "125",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "127",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "126",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "128",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "140",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "134",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "138",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "137",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "133",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "131",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "132",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "129",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "135",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "130",
+      "cat": "emotional_cues",
+      "fine": "visual_cues",
+      "emo_ok": 1,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "139",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "136",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "142",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "141",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "144",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "143",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "155",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 1,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "154",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "149",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "150",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "153",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "145",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "151",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "148",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "156",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "147",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "146",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "152",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "157",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "160",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "159",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "158",
+      "cat": "perspective_taking",
+      "fine": "faux_pas",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "170",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "164",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "162",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "168",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "169",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "165",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "172",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "161",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "166",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 1,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "163",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "167",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "171",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 1,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "173",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "175",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "174",
+      "cat": "perspective_taking",
+      "fine": "strange_story",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "176",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "185",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "182",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "187",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "184",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "186",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "181",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "188",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "179",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "180",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "177",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "178",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "183",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "189",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "191",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "192",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "190",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "197",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "193",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "198",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "196",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 1,
+      "cau_ok": 1,
+      "both_ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "199",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 0,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "200",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "195",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "194",
+      "cat": "perspective_taking",
+      "fine": "false_belief",
+      "emo_ok": 0,
+      "cau_ok": 1,
+      "both_ok": 0,
+      "parse_fail": 0
+    }
+  ],
+  "ea_details": [
+    {
+      "qid": "6",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "5",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "16",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "18",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "14",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "4",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "13",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "17",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "9",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "11",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "10",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "12",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "15",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "2",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "8",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "3",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "1",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "7",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "21",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "24",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "31",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "20",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "25",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "28",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "19",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "30",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "27",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "32",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "23",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "29",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "26",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "22",
+      "cat": "Personal-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "33",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "34",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "41",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "39",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "48",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "47",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "35",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "45",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "38",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "36",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "37",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "42",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "40",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "49",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "44",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "50",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "43",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "46",
+      "cat": "Personal-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "62",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "65",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "53",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "61",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "59",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "51",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "55",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "57",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "56",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "64",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "54",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "58",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "52",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "63",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "60",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "66",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "67",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "72",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "74",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "68",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "69",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "79",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "75",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "71",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "73",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "77",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "81",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "80",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "70",
+      "cat": "Social-Others",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "76",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "82",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "83",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "78",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "96",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "87",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "92",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "86",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "98",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "97",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "90",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "95",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "88",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "91",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "85",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "84",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "89",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "94",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "93",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "99",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "103",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "100",
+      "cat": "Social-Others",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "101",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "102",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "107",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "108",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "113",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "110",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "111",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "109",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "105",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "104",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "106",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "114",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "112",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "115",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "118",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "125",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "124",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "127",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "117",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "122",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "123",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "126",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "128",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "129",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "119",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "116",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "121",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "130",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "120",
+      "cat": "Personal-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "131",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "134",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "133",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "132",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "135",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "147",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "139",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "138",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "136",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "145",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "141",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "137",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "140",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "143",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "144",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "142",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "146",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "151",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "155",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "160",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "162",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "154",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "157",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "156",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "148",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "153",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "161",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "149",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "159",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "152",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "158",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "150",
+      "cat": "Personal-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "163",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "164",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "166",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "165",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "167",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "176",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "171",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "179",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "174",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "168",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "169",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "178",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "172",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "175",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "170",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "177",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "173",
+      "cat": "Social-Self",
+      "qtype": "Action",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "185",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "193",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "187",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "188",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "192",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "191",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "189",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "186",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "180",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "190",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "194",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "182",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "183",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "184",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "181",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "195",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "199",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "198",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "196",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    },
+    {
+      "qid": "197",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 1,
+      "parse_fail": 0
+    },
+    {
+      "qid": "200",
+      "cat": "Social-Self",
+      "qtype": "Response",
+      "ok": 0,
+      "parse_fail": 0
+    }
+  ]
+}

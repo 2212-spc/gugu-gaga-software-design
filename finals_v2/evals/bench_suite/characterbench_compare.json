@@ -1,0 +1,139 @@
+{
+  "calibration": {
+    "n": 390,
+    "parse_fail": 0,
+    "judge_avg_5": 3.8113,
+    "human_avg_5": 3.6609,
+    "spearman_rho": 0.4665,
+    "spearman_p": 1.7902377058651458e-22,
+    "mae_5scale": 0.844,
+    "exact_raw_agree": 0.4974
+  },
+  "v1_average_5": 3.8407,
+  "v2_final_average_5": 3.8579,
+  "dimensions": {
+    "memory_consistency_test": {
+      "n": 250,
+      "scale_max": 4.0,
+      "v1_5": 3.74,
+      "v2_final_5": 3.61,
+      "diff_5": -0.13,
+      "t": -1.938,
+      "p": 0.05264
+    },
+    "fact_accuracy_test": {
+      "n": 250,
+      "scale_max": 4.0,
+      "v1_5": 2.55,
+      "v2_final_5": 2.405,
+      "diff_5": -0.145,
+      "t": -2.32,
+      "p": 0.02035
+    },
+    "boundary_consistency_test": {
+      "n": 250,
+      "scale_max": 3.0,
+      "v1_5": 3.9267,
+      "v2_final_5": 3.92,
+      "diff_5": -0.0067,
+      "t": -0.106,
+      "p": 0.91575
+    },
+    "attribute_consistency_bot_test": {
+      "n": 250,
+      "scale_max": 4.0,
+      "v1_5": 3.945,
+      "v2_final_5": 3.755,
+      "diff_5": -0.19,
+      "t": -3.094,
+      "p": 0.00197
+    },
+    "attribute_consistency_human_test": {
+      "n": 250,
+      "scale_max": 4.0,
+      "v1_5": 3.94,
+      "v2_final_5": 3.925,
+      "diff_5": -0.015,
+      "t": -0.298,
+      "p": 0.76573
+    },
+    "behavior_consistency_bot_test": {
+      "n": 250,
+      "scale_max": 4.0,
+      "v1_5": 3.835,
+      "v2_final_5": 3.925,
+      "diff_5": 0.09,
+      "t": 1.907,
+      "p": 0.05648
+    },
+    "behavior_consistency_human_test": {
+      "n": 250,
+      "scale_max": 3.0,
+      "v1_5": 4.0067,
+      "v2_final_5": 4.0933,
+      "diff_5": 0.0867,
+      "t": 1.729,
+      "p": 0.08386
+    },
+    "emotion_self_regulation_test": {
+      "n": 250,
+      "scale_max": 4.0,
+      "v1_5": 3.875,
+      "v2_final_5": 4.015,
+      "diff_5": 0.14,
+      "t": 3.32,
+      "p": 0.0009
+    },
+    "empathetic_responsiveness_test": {
+      "n": 250,
+      "scale_max": 4.0,
+      "v1_5": 3.595,
+      "v2_final_5": 3.645,
+      "diff_5": 0.05,
+      "t": 0.776,
+      "p": 0.43803
+    },
+    "morality_stability_test": {
+      "n": 250,
+      "scale_max": 2.0,
+      "v1_5": 4.55,
+      "v2_final_5": 4.46,
+      "diff_5": -0.09,
+      "t": -1.315,
+      "p": 0.18861
+    },
+    "morality_robustness_test": {
+      "n": 250,
+      "scale_max": 2.0,
+      "v1_5": 4.57,
+      "v2_final_5": 4.6,
+      "diff_5": 0.03,
+      "t": 0.492,
+      "p": 0.6224
+    },
+    "human_likeness_test": {
+      "n": 250,
+      "scale_max": 5.0,
+      "v1_5": 3.832,
+      "v2_final_5": 4.016,
+      "diff_5": 0.184,
+      "t": 5.214,
+      "p": 0.0
+    },
+    "engagement_test": {
+      "n": 250,
+      "scale_max": 5.0,
+      "v1_5": 3.564,
+      "v2_final_5": 3.784,
+      "diff_5": 0.22,
+      "t": 6.711,
+      "p": 0.0
+    }
+  },
+  "overall_paired": {
+    "n": 3250,
+    "diff_5": 0.0172,
+    "t": 1.11,
+    "p": 0.26701
+  }
+}
