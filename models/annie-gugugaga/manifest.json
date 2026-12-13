@@ -1,0 +1,41 @@
+{
+  "run": "public-multiturn-r03-human-anchors",
+  "default_variant": "dpo",
+  "status": "experimental",
+  "base": "initial competition merged model, model-v1 release; not official Qwen3-8B weights",
+  "base_files_sha256": {
+    "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "model-00001-of-00005.safetensors": "42a14ae9884b02bd89c559fc499ef5f7277b8cea29ef05e82a1d664dbcbac9e5",
+    "model-00002-of-00005.safetensors": "8b975eaeef78082d83a9e39f4653442c478b32c5ca45f304435ba41af13ae879",
+    "model-00003-of-00005.safetensors": "83d335f0506020d3c9776bfac8a1c5e1fa8c3dbc30f234f668bdd0d027551ccd",
+    "model-00004-of-00005.safetensors": "bf4b7416fe377dcea2a953cc043dee20ef83e60edb61f1380f16899e0319ee41",
+    "model-00005-of-00005.safetensors": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+    "model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d2b4d083b0d45a5e6a19e7cd4b9c72d66dcc0d8e6d98f66460f802602296bd56"
+  },
+  "release_tag": "annie-gugugaga-r03",
+  "repository": "2212-spc/gugu-gaga-software-design",
+  "adapters": {
+    "sft": {
+      "path": "models/annie-gugugaga/sft/adapter_model.safetensors",
+      "sha256": "8c46be8bc9d764c9fb5204b4edd81a18853d5252639420472c2a71508ad51508",
+      "bytes": 174655536,
+      "asset": "annie-gugugaga-r03-sft.safetensors"
+    },
+    "dpo": {
+      "path": "models/annie-gugugaga/dpo/adapter_model.safetensors",
+      "sha256": "cb013cb4a0ef4ec96f0c54f1c155b04592b0555a45e60fa933d98e65701ffa5c",
+      "bytes": 174655536,
+      "asset": "annie-gugugaga-r03-dpo.safetensors"
+    }
+  },
+  "training": {
+    "sft_steps": 195,
+    "dpo_steps": 20,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "human_annotations_used": true
+  },
+  "complete_acceptance_passed": false
+}
