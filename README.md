@@ -10,7 +10,11 @@
 | 设计文档源文件与脚本 | [附件_源文件与脚本/](附件_源文件与脚本/) |
 | 合并模型权重（约 16.4 GB） | [model-v1 Release](https://github.com/2212-spc/gugu-gaga-software-design/releases/tag/model-v1) |
 
-## 下载并还原权重
+## annie-gugugaga 当前模型
+
+本分支归档第 3 轮 SFT 与 DPO LoRA，默认使用 DPO。底座为原初赛合并模型。下载、校验和加载步骤见 [当前模型说明](models/annie-gugugaga/README.md)。这是试验版本，未完成全部质量验收。
+
+## 下载并还原初赛底座权重
 
 权重来自服务器的 `participant/model/`，为 Qwen3-8B + LoRA 合并后的 BF16 模型。为满足 GitHub Release 单附件大小限制，每个权重文件拆成不超过 2,000,000,000 字节的分片。配置、分词器和模型许可证已保存在仓库中。
 
@@ -37,4 +41,4 @@ sha256sum -c MODEL_SHA256SUMS
 bash participant/start.sh test_inference_data.jsonl result
 ```
 
-本次服务器归档包含现有合并权重、自检数据和实验记录；复现文档提到的完整训练集、独立 LoRA 适配器与其他检查点未出现在本次归档目录中。
+原 model-v1 归档包含初赛合并权重、自检数据和实验记录。当前第 3 轮独立 LoRA 适配器与加载说明见上方 annie-gugugaga 入口；完整训练集不随本分支发布。

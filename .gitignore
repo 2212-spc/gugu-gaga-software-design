@@ -4,3 +4,6 @@ participant/model/*.part*
 __pycache__/
 *.pyc
 .DS_Store
+
+# Current adapters are attached to the annie-gugugaga-r03 Release.
+models/annie-gugugaga/*/*.safetensors
