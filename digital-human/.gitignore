@@ -11,3 +11,10 @@ private/
 *.safetensors
 *.pt
 .env*
+.venv*/
+__pycache__/
+*.py[cod]
+*.part
+*.pid
+*.onnx
+!.env.example
