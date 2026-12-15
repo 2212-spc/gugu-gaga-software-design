@@ -1,0 +1,62 @@
+/* Keep the call toggle in the top navigation, separate from the live meter. */
+#call{width:auto;aspect-ratio:auto;gap:7px;border-radius:32px;padding:0 16px;color:#a4ead8;border:1px solid #a4ead83d;background:#80e6cc12;font:500 14px system-ui;white-space:nowrap;flex:none}
+#call:hover{background:#86ead72b}
+#call svg{width:18px;height:18px;stroke-width:1.85}
+#composer.calling{border-color:#9de6d682}
+.calling :is(#mic,#text,#send){display:none}
+#call[aria-pressed="true"]{background:#f4b29e;color:#431f23;border-color:#ffd8be}
+#call[aria-pressed="true"]:hover{background:#ffd0b5}
+#call[aria-pressed="true"] svg{transform:rotate(135deg)}
+#call-strip{height:100%;flex:1;min-width:0;display:flex;align-items:center;gap:12px}
+#mute-mic{background:#a6e7d516;color:#a5ecd8;border:1px solid #a1e9d942}
+#mute-mic[aria-pressed=false] .slash{display:none}
+#mute-mic[aria-pressed=true]{color:#ffd1b7;background:#fac3941c;border-color:#fac39440}
+#call-label{font-size:14px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#call-time{margin-left:auto;color:#bfd1e6;font-size:13px;font-variant-numeric:tabular-nums}
+.sound-bars{display:flex;align-items:center;gap:3px;height:28px;color:#9bead6}
+.sound-bars span{width:3px;height:7px;background:currentColor;border-radius:3px;transition:transform .09s}
+.sound-bars span:nth-child(even){height:14px}
+.sound-bars span:nth-child(3){height:21px}
+[data-mode=talking] .sound-bars{transform:scaleY(calc(.48 + var(--level,0)*.85))}
+[data-mode=reply] .sound-bars{color:#ffdb9c}
+[data-mode=muted] .sound-bars{color:#f8c7a8;transform:scaleY(.28)}
+#messages .interrupted b::after{content:" · 已打断";font-size:11px;letter-spacing:0;color:#b8c9df}
+@media(max-width:560px){
+ #call{font-size:13px;padding-inline:11px;gap:5px}
+ #call-label{font-size:13px}
+ #call-strip{gap:8px}
+ #call-time{font-size:12px}
+ .sound-bars{gap:2px}
+}
+
+/* Keep the original quiet mode and leave hang-up accessible above the mobile inspector. */
+body.still #call{display:none}
+@media(max-width:860px){
+ body.in-call #inspector{top:calc(max(18px,3.2dvh) + 52px)}
+}
+@media(max-width:450px){
+ nav #call{width:37px;height:37px;padding:0}
+ #call span{display:none}
+}
+@media(max-width:375px){
+ body>header{left:12px;right:12px}
+ body>header nav{gap:3px}
+}
+@media(max-width:355px){
+ nav #call{width:33px;height:33px}
+ .sound-bars{display:none}
+}
+@media(min-width:861px) and (max-width:1490px){
+ body.observing #monitor-toggle{width:44px;padding:0}
+ body.observing #monitor-toggle span{display:none}
+}
+@media(min-width:861px) and (max-width:1190px){
+ body.observing .status{top:72px;left:calc((100vw - var(--offset)) / 2)}
+}
+@media(min-width:861px) and (max-width:960px){
+ body.observing #call{width:44px;padding:0}
+ body.observing #call span{display:none}
+ body.observing .brand{font-size:23px;gap:6px;letter-spacing:3px}
+ body.observing .brand svg{width:26px}
+}
+@media(max-height:600px) and (max-width:450px){nav #call{width:34px;height:34px}}

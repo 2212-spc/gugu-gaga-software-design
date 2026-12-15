@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'self' ws://127.0.0.1:18644 ws://localhost:18644; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="/lamp.svg"><title>栖光 · 湖畔夜话</title><link rel="stylesheet" href="/night.css?v=22"><link rel="stylesheet" href="/inspector.css?v=19"><link rel="stylesheet" href="/call.css?v=32"><link rel="stylesheet" href="/book.css?v=25"><link rel="stylesheet" href="/lake.css?v=32"></head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main id="stage" aria-label="栖光抱着星星灯坐在湖边"><canvas id="water"></canvas><canvas id="actor"></canvas><canvas id="lights"></canvas></main>
+<header><div class="brand"><svg viewBox="0 0 36 40"><path d="M10 10a8 8 0 0 1 16 0M9 11h18l5 21q-14 8-28 0zM6 11h24"/><path fill="currentColor" d="m18 15 2.4 5.5L26 23l-5.6 2.5L18 31l-2.4-5.5L10 23l5.6-2.5z"/></svg>栖光</div>
+<nav>
+<button id="immerse" title="沉浸陪伴" aria-label="沉浸陪伴" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/><path d="m12 8 1.2 2.8L16 12l-2.8 1.2L12 16l-1.2-2.8L8 12l2.8-1.2Z"/></svg><span>沉浸</span></button>
+<button id="voice" title="关闭朗读" aria-label="关闭朗读" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path class="waves" d="M16 9q3 3 0 6m3-9q5 6 0 12"/><path class="mute" d="m16 10 5 5m0-5-5 5"/></svg></button>
+<button id="history" title="对话记录" aria-label="对话记录"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7m-2-12v5h5m4-4v5l3 2"/></svg></button>
+<button id="settings" title="设置" aria-label="设置"><svg viewBox="0 0 24 24"><path d="M3 7h4m5 0h9M3 17h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg></button>
+<button id="monitor-toggle" aria-controls="inspector" aria-expanded="false" title="展开四层架构" aria-label="展开四层架构"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M15 4v16M6 13h2l1-4 2 6 1-2"/></svg><span>四层架构</span></button>
+<button type="button" id="call" aria-label="开启连续语音通话" aria-pressed="false" title="开启连续语音通话" disabled><svg viewBox="0 0 24 24"><path d="M5 3h3l2 5-2.6 2.5a15 15 0 0 0 6.1 6.1L16 14l5 2v3a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span>通话</span></button>
+</nav></header>
+<div class="status"><i></i><span id="state" role="status">正在连接</span></div>
+<div id="lake-tools" hidden aria-label="陪伴选项">
+ <button id="still" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A9 9 0 0 1 10 3a9 9 0 1 0 10 11Z"/><path d="M17 4v5m-2.5-2.5h5"/></svg><span>安静陪伴</span></button>
+ <button id="ambience"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6m4-10v14m5-16v18m5-15v12m4-9v6"/></svg><span>环境音</span></button>
+ <button id="full" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg><span>全屏</span></button>
+</div>
+<footer>
+<div id="lake-caption" hidden aria-live="polite"><small id="caption-name"></small><div id="caption-copy"></div></div>
+<div id="still-note" hidden><span>安静陪伴</span><div>不说话也没关系，我陪你坐一会儿。</div></div>
+<div id="feed">
+<div id="messages" role="log" aria-label="本次对话" tabindex="0">
+<p><b>栖光</b><span>今天过得怎么样？慢慢说，我在听。</span></p>
+</div>
+<button type="button" id="latest" hidden aria-label="回到最新消息" title="回到最新消息"><svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></button>
+</div>
+<div id="support" hidden>
+ <span id="care-title" role="status"></span>
+ <div><button id="sit">陪我待一会儿</button><button id="outreach"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4 12a5.1 5.1 0 0 1 8-6.25A5.1 5.1 0 0 1 20 12z"/></svg>我想找人聊聊</button>
+ <button id="rest-care" aria-label="收起关怀提示"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+</div>
+<form id="composer">
+<button type="button" id="mic" aria-label="按住说话" title="按住说话" disabled><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg></button>
+<input id="text" placeholder="和栖光说说心里话…" autocomplete="off" maxlength="800" aria-label="输入消息">
+<div id="call-strip" hidden>
+<button type="button" id="mute-mic" title="麦克风静音" aria-label="麦克风静音" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/><path class="slash" d="M3 3l18 18"/></svg></button>
+<div class="sound-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+<span id="call-label" role="status">正在听你说</span><span id="call-time">00:00</span>
+</div>
+<button type="submit" id="send" title="发送" aria-label="发送" disabled><svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button>
+<button type="button" id="stop" title="打断栖光" aria-label="打断栖光" hidden><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3" fill="currentColor"/></svg></button>
+</form>
+<div class="footnote"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/></svg><span id="privacy-status">本地推理 · 仅保留本次对话</span><button type="button" data-book>记忆簿</button></div>
+</footer>
+<aside id="inspector" aria-label="四层架构实时显示" inert>
+ <div class="sheet">
+  <div class="monitor-head">
+   <div><small id="turn-count">等待第一轮对话</small><h1>四层架构<span>实时观察</span></h1></div>
+  <button id="collapse-monitor" title="收起面板" aria-label="收起四层架构"><svg viewBox="0 0 24 24"><path d="m6 6 6 6-6 6m7-12 6 6-6 6"/></svg></button>
+  </div>
+  <div id="pipeline" aria-label="本轮执行顺序">
+   <button data-step="emotion"><i>1</i>情绪识别</button><button data-step="memory"><i>2</i>记忆召回</button><button data-step="route"><i>3</i>策略路由</button><button data-step="safety"><i>4</i>安全检查</button><button data-step="first"><i>5</i>首字输出</button>
+  </div>
+  <div class="panels">
+   <div class="layer engine">
+    <button class="layer-head" aria-expanded="false" aria-controls="engine-info">
+     <i><svg viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg></i>
+     引擎层 <span class="badge" id="offline">连接中</span>
+    </button>
+    <div class="runtime">
+     <div><strong>Qwen3-8B <small>LoRA 合并</small></strong><span id="run-status">正在连接</span></div>
+     <div class="latency"><small>TTFT · 模型首字</small><strong id="ttft">—</strong> ms</div>
+    </div>
+    <div class="chart-label"><span>用户情绪 <b id="current-mood">待识别</b></span>
+     <button id="emotion-view" aria-expanded="false" aria-controls="mood-map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>16 类分布</button></div>
+    <div id="chart">
+     <svg aria-hidden="true" preserveAspectRatio="none"></svg>
+     <span id="chart-empty">对话后显示近 10 轮主情绪走势</span>
+     <div id="turn-picks" role="group" aria-label="逐轮查看主情绪匹配强度"></div>
+    </div>
+    <div id="mood-map" hidden>
+     <div class="map-caption"><strong id="map-turn"></strong><span>匹配强度　弱 <i></i> 强</span></div>
+     <div id="heatmap"></div>
+     <div class="map-caption"><span id="map-guide"></span><button id="mood-reset" hidden>回到最新 ↗</button></div>
+    </div>
+    <div id="engine-info" class="more" hidden></div>
+   </div>
+   <div class="layer policy">
+    <button class="layer-head" aria-expanded="false" aria-controls="route-info">
+     <i><svg viewBox="0 0 24 24"><path d="M6 17V6m0 8c0-5 12 0 12-8"/><circle cx="6" cy="4" r="2"/><circle cx="18" cy="4" r="2"/><circle cx="6" cy="19" r="2.5"/></svg></i>
+     编排层 <span class="badge" id="route-value">等待路由</span>
+    </button>
+    <div class="checks"><span>人设一致性 <b id="persona">—</b></span><span>防死循环 <b id="repetition">—</b></span></div>
+    <div id="route-info" class="more" hidden></div>
+   </div>
+   <div class="layer memory">
+    <button class="layer-head" aria-expanded="false" aria-controls="memory-info">
+     <i><svg viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q5-2 10 1 5-3 10-1V5q-6-2-10 1v14"/></svg></i>
+     记忆层 <span id="recall-count">本轮召回 0 条</span>
+    </button>
+    <div id="tags"></div><div id="sources"></div>
+    <div id="memory-info" class="more" hidden>
+     <button class="book-link" data-book>查看和管理记忆 <span>↗</span></button>
+     <div id="profile-details"></div>
+     <div class="memory-mode"><b>长期记忆</b><button role="switch" aria-checked="false" aria-label="长期记忆" id="keep-profile"></button></div>
+     <div id="privacy-note">开启后，性格、兴趣和沟通偏好可跨会话使用。称呼、日程、关系和近期心情请在记忆簿单独开启。</div>
+    </div>
+   </div>
+   <div class="layer guard">
+    <button class="layer-head" aria-expanded="false" aria-controls="guard-info">
+     <i><svg viewBox="0 0 24 24"><path d="M12 2 3.5 5v6q0 7 8.5 11 8.5-4 8.5-11V5zM8 12l3 3 5-6"/></svg></i>
+     安全层 <span id="guard-status">等待检查</span>
+    </button>
+    <div class="levels"><span>正常</span><span>轻度压力</span><span>持续低落</span><span>危机干预</span></div>
+    <div id="output-result" hidden></div>
+    <div id="guard-info" class="more" hidden></div>
+   </div>
+  </div>
+  <div class="panel-note">节点显示累计耗时 · 点击各层查看依据</div>
+ </div>
+</aside>
+<dialog id="panel" aria-labelledby="heading"><section><h2 id="heading">对话记录</h2>
+<button id="close" aria-label="关闭"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></section>
+<div id="expanded" hidden></div>
+<div id="controls" hidden>
+<div class="voice-row"><span>栖光的声音</span><strong>软糯小海獭 · A</strong><button id="preview" type="button" disabled>试听</button></div>
+<div id="hint" role="status">音色已锁定，语速调整从下一次回复生效</div>
+<label>朗读音量<input type="range" min="0" max="100" value="80" id="volume" autocomplete="off"><span class="pref-value" id="volume-value" aria-hidden="true"></span></label>
+<label>朗读速度<input type="range" min="0.8" max="1.4" step="0.05" value="1" id="speed" autocomplete="off"><span class="pref-value" id="speed-value" aria-hidden="true"></span></label>
+<button class="book-link" id="settings-audio">湖畔环境音 <span>选择与调节 ↗</span></button>
+<button class="book-link" id="settings-help">找人聊聊 <span>查看支持方式 ↗</span></button>
+<label>自主动作<input type="checkbox" checked id="autonomous" autocomplete="off"></label>
+<label>视线跟随<input type="checkbox" checked id="track" autocomplete="off"></label>
+<button class="book-link" data-book>记忆簿 <span>查看和管理 ↗</span></button>
+<div id="preference-note" role="status" hidden></div>
+<p>本地对话 · Qwen3-8B<br>语音合成 · <span id="engine">连接中</span>　语音识别 · SenseVoice</p>
+</div></dialog>
+<dialog id="notebook" aria-labelledby="book-title">
+ <div class="book-top"><div class="book-mark"><svg viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q5-2 10 1 5-3 10-1V5q-6-2-10 1v14"/><path d="m17 8 .7 1.8 1.8.7-1.8.7L17 13l-.7-1.8-1.8-.7 1.8-.7Z"/></svg></div>
+ <div><h2 id="book-title">栖光的记忆簿</h2><small id="book-summary"></small></div>
+ <button aria-label="关闭记忆簿" id="book-close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+ <div id="book-body">
+  <div class="retention">
+   <div class="book-row"><div><strong>长期记忆</strong><small>跨会话保留兴趣、性格和沟通偏好</small></div><button id="book-basic" role="switch" aria-label="长期记忆" aria-checked="false"></button></div>
+   <div class="book-row"><div><strong>生活记忆</strong><small>保留称呼、生日、日程、关系和近 7 天的心情，可用于下次问候</small></div><button id="book-life" role="switch" aria-label="生活记忆" aria-checked="false"></button></div>
+  </div>
+  <div id="book-filters" aria-label="记忆分类"></div>
+  <div id="book-list"></div>
+ </div>
+ <div id="book-foot">
+  <div id="book-status" role="status"></div>
+  <div id="book-confirm" hidden><span id="confirm-message"></span><div><button id="book-cancel">取消</button><button id="book-accept">确认</button></div></div>
+  <small id="book-note">仅在项目服务器保存已开启类别的短标签和出处，不保存整段聊天。共用浏览器时，请留意个人信息。</small>
+ </div>
+</dialog>
+<div id="notice" role="status" hidden></div>
+<dialog id="sounds" class="lake-dialog" aria-labelledby="sounds-title">
+ <section><h2 id="sounds-title">湖畔环境音</h2><button class="lake-close" aria-label="关闭环境音设置" data-dismiss><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></section>
+ <p>轻轻调入喜欢的声音。通话或录音时自动静音。</p>
+ <div id="mix"><label><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6m4-10v14m5-16v18m5-15v12m4-9v6"/></svg><strong>湖水</strong><input type="range" min="0" max="100" value="0" aria-label="湖水音量"><output>关</output></label><label><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A9 9 0 0 1 10 3a9 9 0 1 0 10 11Z"/><path d="M17 4v5m-2.5-2.5h5"/></svg><strong>晚风</strong><input type="range" min="0" max="100" value="0" aria-label="晚风音量"><output>关</output></label><label><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4 12a5.1 5.1 0 0 1 8-6.25A5.1 5.1 0 0 1 20 12z"/></svg><strong>虫鸣</strong><input type="range" min="0" max="100" value="0" aria-label="虫鸣音量"><output>关</output></label></div>
+ <button id="mix-resume" hidden>播放上次的环境音</button>
+ <div class="lake-actions"><button id="mix-off">全部关闭</button><button id="mix-night" class="bright">夜晚湖畔</button></div>
+</dialog>
+<dialog id="help" class="lake-dialog" aria-labelledby="help-title">
+ <section><h2 id="help-title">找人聊聊</h2><button class="lake-close" aria-label="关闭支持方式" data-dismiss><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></section>
+ <p id="help-urgent" hidden></p>
+ <p id="help-body">可以找一位你信任的朋友、家人、辅导员，或联系学校心理中心。想开口却不知道怎么说时，可以用下面这段话。</p>
+ <textarea id="draft" rows="3" aria-label="可修改的求助文字" maxlength="400"></textarea>
+ <div class="lake-actions"><span id="copy-status" role="status">仅供复制，不会自动发送</span><button id="copy" class="bright">复制文字</button></div>
+</dialog>
+<script type="module" src="/chat.js?v=32"></script></body></html>

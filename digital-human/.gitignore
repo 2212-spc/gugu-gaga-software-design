@@ -1,0 +1,13 @@
+.tools/
+node_modules/
+models/
+logs/
+versions/
+private/
+*.sqlite*
+*.db
+*.log
+*.pcm
+*.safetensors
+*.pt
+.env*

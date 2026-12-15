@@ -1,0 +1,61 @@
+/* The notebook shares the lake glass palette while leaving the stage unchanged. */
+.footnote button[data-book],#welcome-source{pointer-events:auto;width:auto;height:auto;background:transparent;color:#ffda9a;border:0;border-radius:6px;font:inherit;padding:0 4px}
+.footnote button[data-book]{border-left:1px solid #abcaed47;padding-left:12px;border-radius:0;margin-left:3px}
+#welcome-source{font-size:11px;margin:1px 0 0 4px}
+#inspector .book-link,#controls .book-link{width:100%;height:auto;padding:9px 13px;background:#beaffc13;border:1px solid #c2b0ff30;color:#ecdeff;justify-content:space-between;border-radius:12px;font-size:14px}
+.book-link span{color:#d9c4ff;font-size:12px}
+#profile-details{max-height:120px;overflow:auto;margin-top:6px}
+#tags{max-height:59px;overflow:auto;scrollbar-width:thin}
+#tags span:is([data-kind=称呼],[data-kind=生日]){color:#ffdaa2;background:#ffce8121}
+#tags span[data-kind=日程]{color:#b9dcff;background:#71b4ff24}
+#tags span[data-kind=心情]{color:#ffc4b7;background:#ff937421}
+#notebook{width:min(542px,94vw);max-width:96vw;padding:0;max-height:88dvh;color:#f6f3eb;background:radial-gradient(110% 74% at 95% 0%,#d3a77b1c,transparent),linear-gradient(148deg,#162f4bf5,#0c1d34fa);border:1px solid #cbddff44;overflow:hidden;box-shadow:0 24px 80px #040c1f88,inset 0 1px 0 #ffffff0c}
+#notebook[open]{display:flex;flex-direction:column}
+#notebook::backdrop{background:#020b1e7a;backdrop-filter:blur(5px)}
+#notebook small{display:block;color:#b3c6dc;font-size:12px;line-height:1.6}
+.book-top,.book-row,.entry,.entry-heading,.book-actions,#book-filters,#book-confirm>div{display:flex;align-items:center;gap:10px}
+.book-top{padding:21px 23px 17px;gap:13px}
+.book-mark{display:grid;place-items:center;width:44px;height:44px;border-radius:15px;color:#ffda96;background:#ffcc8117;border:1px solid #ffcc8140}
+.book-mark svg{width:25px;height:25px}
+#book-title{font:600 21px/1.5 "Microsoft YaHei",system-ui;letter-spacing:2px;color:#ffe3b2;margin:0}
+#book-close{width:34px;height:34px;margin-left:auto}
+#book-body{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b0ceea57 transparent;padding:1px 22px 10px}
+.retention{border-radius:17px;padding:1px 15px;background:#d8eaff09;border:1px solid #d8eaff21}
+.book-row{padding:12px 0;justify-content:space-between;gap:15px}
+.book-row+.book-row{border-top:1px solid #bfd5ef22}
+.book-row strong,.entry strong{font-size:14px;font-weight:550}
+.book-row small{margin-top:3px}
+#notebook [role=switch]{flex:none;width:42px;height:25px;justify-content:flex-start;padding:3px;border:0;border-radius:20px;background:#516680}
+#notebook [role=switch]::before{content:"";height:19px;width:19px;border-radius:50%;background:#fffbf3;box-shadow:0 1px 5px #0003;transition:transform .2s}
+#notebook [role=switch][aria-checked=true]{background:#40967f}
+#notebook [role=switch][aria-checked=true]::before{transform:translateX(17px)}
+#book-filters{gap:6px;padding:17px 0 11px;flex-wrap:wrap}
+#book-filters button,.book-actions button,#book-confirm button{border:1px solid transparent;width:auto;height:auto;padding:6px 12px;font:13px system-ui;color:#c7d8ee;background:#c9dbff0a;border-radius:20px;white-space:nowrap}
+#book-filters button[aria-pressed=true],#book-accept,.book-actions .primary{color:#ffdda3;background:#ffcc7c19;border-color:#ffce803b}
+.entry{gap:5px;min-height:70px;padding:11px 2px;flex-wrap:wrap;border-bottom:1px solid #b8ceef20}
+.entry-content{flex:1;min-width:175px}
+.entry-content small{margin-top:6px}
+.entry-heading{gap:8px;line-height:1.5;overflow-wrap:anywhere}
+.entry.highlight{border-color:#ffc97782;background:#ffcb8008}
+.kind{display:inline-block;white-space:nowrap;color:#d6c7ff;font-size:12px;padding:2px 8px;background:#bb9fff1e;border-radius:8px}
+.entry[data-kind=日程] .kind{color:#b3d6ff;background:#75b3ff24}
+.entry[data-kind=心情] .kind{color:#ffcabf;background:#fd967321}
+.entry[data-kind=称呼] .kind{color:#ffda99;background:#ffc0691c}
+.book-actions{margin-left:auto;gap:3px}
+.book-actions button{padding:6px 8px;background:transparent}
+.book-actions .danger{color:#ffc6b9}
+.book-actions button:hover,#book-filters button:hover{background:#d2e9ff15}
+.entry label{display:flex;width:100%;gap:15px;margin:5px 0;font-size:13px;color:#c6d7ee}
+.entry input,.entry select{min-width:0;flex:1;background:#0a1b34;border:1px solid #7991b488;color:#fff6e7;padding:8px;font-size:14px;border-radius:9px}
+.book-empty{text-align:center;padding:28px 0 34px;font-size:15px;line-height:2.3;color:#fbe5c8}
+#book-foot{padding:12px 23px 17px;border-top:1px solid #bddcff22;font-size:14px;line-height:1.6}
+#book-status:not(:empty){color:#ffda9a;margin-bottom:5px;font-size:13px}
+#book-confirm>div{justify-content:flex-end;margin-top:10px}
+@media(max-width:490px){
+ .book-top{padding:15px}.book-top .book-mark{width:38px;height:38px}
+ #book-body{padding:0 14px 8px}#book-foot{padding:10px 15px}
+ #book-filters{gap:3px}#book-filters button{font-size:12px;padding:6px 9px}
+ #notebook{max-height:91dvh}#notebook small{font-size:11px}
+ .entry-content{flex-basis:66%}.book-actions button{padding:6px}
+ .entry input,.entry select{font-size:16px}
+}
