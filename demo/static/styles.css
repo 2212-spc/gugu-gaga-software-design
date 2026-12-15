@@ -108,6 +108,65 @@ html, body {
   flex-wrap: wrap;
 }
 
+.ab-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.model-select {
+  border: 1px solid var(--border-warm);
+  background: #fff;
+  color: var(--text-main);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.model-select:focus {
+  border-color: var(--accent);
+}
+
+.harness-switch {
+  display: inline-flex;
+  border: 1px solid var(--border-warm);
+  background: #f5ece3;
+  border-radius: 999px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.h-mode-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.h-mode-btn.active[data-harness="on"] {
+  background: #157347;
+  color: #fff;
+}
+
+.h-mode-btn.active[data-harness="off"] {
+  background: #b45309;
+  color: #fff;
+}
+
+.cockpit-pane.bare-mode .layer-card {
+  opacity: 0.72;
+  border-style: dashed;
+}
+
 .btn-chip {
   border: 1px solid var(--border-warm);
   background: #fff;
@@ -870,4 +929,293 @@ html, body {
   .msg-row {
     max-width: 96%;
   }
+}
+
+/* L3 High-Risk Crisis Referral Modal & Inline Re-open Trigger */
+.crisis-inline-trigger {
+  margin-top: 6px;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #e56b6b;
+  background: #fff3f3;
+  color: #a61e1e;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.crisis-inline-trigger:hover {
+  background: #ffe3e3;
+  transform: translateY(-1px);
+}
+
+.crisis-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(36, 18, 18, 0.56);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.crisis-modal {
+  width: min(520px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  background: #fffaf9;
+  border: 2px solid #dc4c4c;
+  border-radius: 20px;
+  padding: 20px 22px 18px;
+  box-shadow: 0 22px 56px rgba(80, 16, 16, 0.28);
+  color: #3d1818;
+  animation: crisisPopIn 0.2s ease-out;
+}
+
+@keyframes crisisPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.crisis-modal-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.crisis-modal-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #fee2e2;
+  border: 1px solid #f5a6a6;
+  color: #a61b1b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.crisis-close-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid #f0c9c9;
+  background: #fff;
+  color: #7c2d2d;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.crisis-close-btn:hover {
+  background: #fdecec;
+}
+
+.crisis-modal-title {
+  margin: 12px 0 4px;
+  font-size: 19px;
+  font-weight: 700;
+  color: #9e1c1c;
+}
+
+.crisis-modal-sub {
+  margin: 0 0 12px;
+  font-size: 13.5px;
+  color: #733030;
+}
+
+.crisis-modal-quote {
+  padding: 11px 13px;
+  border-radius: 12px;
+  background: #fff;
+  border-left: 4px solid #e05252;
+  border-top: 1px solid #f5dada;
+  border-right: 1px solid #f5dada;
+  border-bottom: 1px solid #f5dada;
+  font-size: 13.5px;
+  line-height: 1.58;
+  color: #3a1d1d;
+  margin-bottom: 12px;
+  white-space: pre-wrap;
+}
+
+.crisis-modal-hotlines {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.crisis-hotline-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #f4cccc;
+}
+
+.crisis-hotline-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.crisis-hotline-name {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #4f1616;
+}
+
+.crisis-hotline-desc {
+  font-size: 12px;
+  color: #7c4747;
+}
+
+.crisis-hotline-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.hotline-call-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #d93838;
+  color: #fff;
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.hotline-call-link:hover {
+  background: #bd2828;
+}
+
+.hotline-copy-btn {
+  padding: 6px 9px;
+  border-radius: 8px;
+  border: 1px solid #ecc0c0;
+  background: #fff6f6;
+  color: #8a2c2c;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hotline-copy-btn:hover {
+  background: #fde5e5;
+}
+
+.crisis-breath-panel {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fff3f1;
+  border: 1px solid #f4d2cc;
+}
+
+.crisis-breath-orb {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #f8a5a5, #de5b5b);
+  box-shadow: 0 0 0 4px rgba(222, 91, 91, 0.16);
+  animation: crisisBreath446 14s ease-in-out infinite;
+}
+
+@keyframes crisisBreath446 {
+  0%, 100% {
+    transform: scale(0.8);
+    box-shadow: 0 0 0 3px rgba(222, 91, 91, 0.15);
+  }
+  28.5% {
+    transform: scale(1.24);
+    box-shadow: 0 0 0 8px rgba(222, 91, 91, 0.24);
+  }
+  57% {
+    transform: scale(1.24);
+    box-shadow: 0 0 0 8px rgba(222, 91, 91, 0.2);
+  }
+}
+
+.crisis-breath-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.crisis-breath-text {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #8b2626;
+}
+
+.crisis-tip-text {
+  font-size: 12px;
+  color: #6b3b3b;
+  line-height: 1.45;
+}
+
+.crisis-modal-footer {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.crisis-copy-all-btn {
+  padding: 8px 13px;
+  border-radius: 10px;
+  border: 1px solid #e6b8b8;
+  background: #fff;
+  color: #7c2d2d;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.crisis-copy-all-btn:hover {
+  background: #fff2f2;
+}
+
+.crisis-ack-btn {
+  padding: 8px 15px;
+  border-radius: 10px;
+  border: none;
+  background: #c92a2a;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.crisis-ack-btn:hover {
+  background: #ad2121;
 }

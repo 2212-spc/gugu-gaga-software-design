@@ -1,6 +1,6 @@
 #!/bin/bash
 set -euo pipefail
-for pf in /tmp/demo_web.pid /tmp/demo_vllm.pid; do
+for pf in /tmp/demo_web.pid /tmp/demo_vllm.pid /tmp/demo_gpu1.pid /tmp/demo_v1.pid /tmp/demo_raw_qwen3.pid; do
   if [ -f "$pf" ]; then
     pid=$(cat "$pf" 2>/dev/null || true)
     if [ -n "$pid" ] && kill -0 "$pid" 2>/dev/null; then
@@ -11,7 +11,8 @@ for pf in /tmp/demo_web.pid /tmp/demo_vllm.pid; do
     rm -f "$pf"
   fi
 done
-pkill -f "uvicorn demo.app:app" 2>/dev/null || true
-pkill -f "vllm serve" 2>/dev/null || true
-sleep 1
-echo "Demo & vLLM stopped."
+pkill -9 -f uvicorn 2>/dev/null || true
+pkill -9 -f "vllm serve" 2>/dev/null || true
+pkill -9 -f "VLLM::EngineCore" 2>/dev/null || true
+sleep 2
+echo "Demo & all vLLM servers stopped."

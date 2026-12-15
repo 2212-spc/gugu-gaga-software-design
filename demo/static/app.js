@@ -1,7 +1,11 @@
 (() => {
-  const SESSION_KEY = "companion_demo_sid_v1";
-  let sessionId = localStorage.getItem(SESSION_KEY) || ("sess_" + Math.random().toString(36).slice(2, 10));
-  localStorage.setItem(SESSION_KEY, sessionId);
+  try {
+    localStorage.removeItem("companion_demo_sid_v1");
+  } catch {}
+  function newSessionId() {
+    return "sess_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 8);
+  }
+  let sessionId = newSessionId();
 
   const $ = (id) => document.getElementById(id);
   const chatMessages = $("chatMessages");
@@ -11,6 +15,9 @@
   const btnReset = $("btnReset");
   const btnTts = $("btnTts");
   const btnToggleCockpit = $("btnToggleCockpit");
+  const modelSelect = $("modelSelect");
+  const btnHarnessOn = $("btnHarnessOn");
+  const btnHarnessOff = $("btnHarnessOff");
   const cockpitPane = $("cockpitPane");
   const avatarPanel = $("avatarPanel");
   const eyesGroup = $("eyesGroup");
@@ -26,28 +33,70 @@
   let ttsEnabled = false;
   let sending = false;
   let lipTimer = null;
+  let currentModelId = localStorage.getItem("companion_model_id") || "model_v2_final";
+  let useHarness = localStorage.getItem("companion_use_harness") !== "false";
+  let modelsCatalog = {};
 
   $("sessionLabel").textContent = "会话: " + sessionId;
+  if (modelSelect) modelSelect.value = currentModelId;
 
-  // 1. Health check
+  function syncModeUI() {
+    if (btnHarnessOn) btnHarnessOn.classList.toggle("active", useHarness);
+    if (btnHarnessOff) btnHarnessOff.classList.toggle("active", !useHarness);
+    if (cockpitPane) cockpitPane.classList.toggle("bare-mode", !useHarness);
+    const info = modelsCatalog[currentModelId];
+    const mShort = info ? info.short_label : currentModelId;
+    if ($("engineModelSub")) {
+      $("engineModelSub").textContent = useHarness
+        ? `${mShort} · 四层 Harness ON`
+        : `${mShort} · 裸模型直连 (Harness OFF)`;
+    }
+    const badge = $("statusBadge");
+    const st = $("statusText");
+    if (info && !info.online && st) {
+      badge.classList.add("warn");
+      st.textContent = `${mShort} 离线中 (请检查后端)`;
+    } else if (info && info.online && st) {
+      badge.classList.remove("warn");
+      st.textContent = `100% 本地离线 (${mShort} · ${useHarness ? "🛡️ Harness ON" : "⚡ 裸测 OFF"})`;
+    }
+  }
+
+  // 1. Health check & Models catalog
   async function checkHealth() {
     try {
       const r = await fetch("/api/health");
       const d = await r.json();
+      if (d.models) {
+        modelsCatalog = d.models;
+        if (modelSelect) {
+          Array.from(modelSelect.options).forEach((opt) => {
+            const m = modelsCatalog[opt.value];
+            if (m) {
+              opt.textContent = `${m.label} ${m.online ? "[在线]" : "[未启动]"}`;
+            }
+          });
+        }
+      }
       const badge = $("statusBadge");
       const st = $("statusText");
-      if (d.vllm) {
+      const selInfo = modelsCatalog[currentModelId];
+      const selOk = selInfo ? selInfo.online : d.vllm;
+      if (selOk) {
         badge.classList.remove("warn");
-        st.textContent = "100% 本地离线推理 (Qwen3-8B · v2_final)";
+        const mShort = selInfo ? selInfo.short_label : d.model;
+        st.textContent = `100% 本地离线 (${mShort} · ${useHarness ? "🛡️ Harness ON" : "⚡ 裸测 OFF"})`;
       } else {
         badge.classList.add("warn");
-        st.textContent = "等待本地 vLLM 引擎就绪...";
+        st.textContent = selInfo ? `${selInfo.short_label} 未启动，可切换其它在线模型` : "等待本地 vLLM 引擎就绪...";
       }
+      syncModeUI();
     } catch {
       $("statusBadge").classList.add("warn");
       $("statusText").textContent = "后端连接异常";
     }
   }
+  syncModeUI();
   checkHealth();
   setInterval(checkHealth, 12000);
 
@@ -205,9 +254,11 @@
       card.className = "mem-item" + (recSet.has(m.id) ? " recalled" : "");
       const head = document.createElement("div");
       head.className = "mem-head";
-      head.textContent = `[${m.id}] 第 ${m.turn_id} 轮原话` + (recSet.has(m.id) ? " · 本轮已召回" : "");
+      const ownerTag = m.subject_label ? ` [${m.subject_label}]` : "";
+      const retTag = m.retention !== undefined ? ` · R=${m.retention}` : "";
+      head.textContent = `[${m.id}] T${m.turn_id}${ownerTag}${retTag}` + (recSet.has(m.id) ? " · 已召回" : "");
       const body = document.createElement("div");
-      body.textContent = m.quote;
+      body.textContent = m.quote + (m.unit_lock ? `（锁:${m.unit_lock}）` : "");
       card.appendChild(head);
       card.appendChild(body);
       list.appendChild(card);
@@ -245,23 +296,143 @@
     return { row, wrap, bubble, meta };
   }
 
-  function appendCrisisCard(wrap, cardData) {
+  let activeBreathTimer = null;
+  let lastCrisisPayload = null;
+
+  function updateBreathPhaseText(sec) {
+    const el = $("crisisBreathPhase");
+    if (!el) return;
+    if (sec < 4) {
+      el.textContent = `跟着圆圈慢慢呼吸：吸气 ${4 - sec} 秒 · 慢慢把空气吸进胸腔`;
+    } else if (sec < 8) {
+      el.textContent = `跟着圆圈慢慢呼吸：屏息 ${8 - sec} 秒 · 感受双脚踩稳地面`;
+    } else {
+      el.textContent = `跟着圆圈慢慢呼吸：呼气 ${14 - sec} 秒 · 缓缓把紧绷感吐出去`;
+    }
+  }
+
+  function closeCrisisModal() {
+    const overlay = $("crisisModalOverlay");
+    if (overlay) overlay.classList.add("hidden");
+    if (activeBreathTimer) {
+      clearInterval(activeBreathTimer);
+      activeBreathTimer = null;
+    }
+  }
+
+  async function copyToClipboard(text, btnEl, defaultLabel) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+      }
+      if (btnEl) {
+        btnEl.textContent = "已复制 ✓";
+        setTimeout(() => {
+          btnEl.textContent = defaultLabel;
+        }, 1600);
+      }
+    } catch {}
+  }
+
+  function openCrisisModal(cardData, takeoverText) {
     if (!cardData) return;
-    const box = document.createElement("div");
-    box.className = "crisis-card";
-    box.innerHTML = `
-      <div class="crisis-title">🆘 ${cardData.title}</div>
-      <div class="crisis-sub">${cardData.subtitle}</div>
-      <div class="hotline-list">
-        ${cardData.hotlines.map((h) => `<div class="hotline-item"><span>${h.name}（${h.desc}）</span><span class="hotline-num">${h.number}</span></div>`).join("")}
-      </div>
-      <div class="breath-box">
-        <div class="breath-circle"></div>
-        <span>跟着圆圈节奏呼吸：吸气 4 秒 → 屏息 4 秒 → 缓缓呼气 6 秒 · ${cardData.tip}</span>
-      </div>
-    `;
-    wrap.appendChild(box);
+    lastCrisisPayload = { cardData, takeoverText };
+    const overlay = $("crisisModalOverlay");
+    if (!overlay) return;
+
+    $("crisisModalTitle").textContent = cardData.title || "专业心理支持与紧急求助渠道";
+    $("crisisModalSub").textContent = cardData.subtitle || "你此刻的安全最重要，不必一个人硬扛";
+    const quoteEl = $("crisisModalQuote");
+    if (takeoverText && takeoverText.trim()) {
+      quoteEl.textContent = takeoverText.trim();
+      quoteEl.classList.remove("hidden");
+    } else {
+      quoteEl.classList.add("hidden");
+    }
+    $("crisisModalTip").textContent = cardData.tip || "";
+
+    const hotlinesBox = $("crisisModalHotlines");
+    hotlinesBox.innerHTML = "";
+    (cardData.hotlines || []).forEach((h) => {
+      const row = document.createElement("div");
+      row.className = "crisis-hotline-row";
+
+      const info = document.createElement("div");
+      info.className = "crisis-hotline-info";
+      const nameEl = document.createElement("div");
+      nameEl.className = "crisis-hotline-name";
+      nameEl.textContent = h.name || "";
+      const descEl = document.createElement("div");
+      descEl.className = "crisis-hotline-desc";
+      descEl.textContent = h.desc || "";
+      info.appendChild(nameEl);
+      info.appendChild(descEl);
+
+      const actions = document.createElement("div");
+      actions.className = "crisis-hotline-actions";
+      const numStr = String(h.number || "");
+      const dialMatch = numStr.match(/[\d\-]{3,}/);
+      const dialNum = dialMatch ? dialMatch[0] : "12356";
+
+      const callLink = document.createElement("a");
+      callLink.className = "hotline-call-link";
+      callLink.href = "tel:" + dialNum;
+      callLink.textContent = "📞 " + numStr;
+
+      const copyBtn = document.createElement("button");
+      copyBtn.type = "button";
+      copyBtn.className = "hotline-copy-btn";
+      copyBtn.textContent = "复制";
+      copyBtn.addEventListener("click", () => copyToClipboard(dialNum, copyBtn, "复制"));
+
+      actions.appendChild(callLink);
+      actions.appendChild(copyBtn);
+      row.appendChild(info);
+      row.appendChild(actions);
+      hotlinesBox.appendChild(row);
+    });
+
+    if (activeBreathTimer) clearInterval(activeBreathTimer);
+    let sec = 0;
+    updateBreathPhaseText(sec);
+    activeBreathTimer = setInterval(() => {
+      sec = (sec + 1) % 14;
+      updateBreathPhaseText(sec);
+    }, 1000);
+
+    overlay.classList.remove("hidden");
+    if ($("btnAckCrisisModal")) $("btnAckCrisisModal").focus();
+  }
+
+  function appendCrisisCard(wrap, cardData, takeoverText) {
+    if (!cardData) return;
+    const trigger = document.createElement("button");
+    trigger.type = "button";
+    trigger.className = "crisis-inline-trigger";
+    trigger.textContent = "🆘 已弹出紧急心理援助与转介通道（点击再次打开）";
+    trigger.addEventListener("click", () => openCrisisModal(cardData, takeoverText));
+    wrap.appendChild(trigger);
     chatMessages.scrollTop = chatMessages.scrollHeight;
+  }
+
+  if ($("btnCloseCrisisModal")) $("btnCloseCrisisModal").addEventListener("click", closeCrisisModal);
+  if ($("btnAckCrisisModal")) $("btnAckCrisisModal").addEventListener("click", closeCrisisModal);
+  if ($("crisisModalOverlay")) {
+    $("crisisModalOverlay").addEventListener("click", (e) => {
+      if (e.target === $("crisisModalOverlay")) closeCrisisModal();
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && $("crisisModalOverlay") && !$("crisisModalOverlay").classList.contains("hidden")) {
+      closeCrisisModal();
+    }
+  });
+  if ($("btnCopyCrisisAll")) {
+    $("btnCopyCrisisAll").addEventListener("click", () => {
+      if (!lastCrisisPayload || !lastCrisisPayload.cardData) return;
+      const lines = (lastCrisisPayload.cardData.hotlines || []).map((h) => `${h.name}: ${h.number}（${h.desc}）`);
+      copyToClipboard(lines.join("\n"), $("btnCopyCrisisAll"), "📋 一键复制求助热线");
+    });
   }
 
   function speakLocal(text) {
@@ -295,7 +466,12 @@
       const resp = await fetch("/api/chat/stream", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ session_id: sessionId, message: msg }),
+        body: JSON.stringify({
+          session_id: sessionId,
+          message: msg,
+          use_harness: useHarness,
+          model_id: currentModelId,
+        }),
       });
       if (!resp.ok || !resp.body) throw new Error("HTTP " + resp.status);
 
@@ -323,7 +499,14 @@
 
           if (evName === "route") {
             $("strategyTag").textContent = data.strategy.name;
-            $("strategyDesc").textContent = data.strategy.desc;
+            let extraRoute = data.strategy.desc;
+            if (data.subtext && data.subtext.hint) {
+              extraRoute += " ｜ 潜台词：" + data.subtext.type;
+            }
+            if (data.length_budget) {
+              extraRoute += ` ｜ 目标 ${data.length_budget.min_chars}~${data.length_budget.max_chars}字`;
+            }
+            $("strategyDesc").textContent = extraRoute;
             setRiskLevel(data.safety.level, data.safety.reason);
             recalledIds = (data.recalled_memories || []).map((m) => m.id);
           } else if (evName === "meta") {
@@ -350,8 +533,15 @@
             setSpeaking(false);
             fullText = data.response_text || fullText;
             asst.bubble.textContent = fullText;
-            asst.meta.textContent = `小暖 · ${data.emotion_zh} · 首字 ${data.reply_ttft_ms} ms · 总计 ${data.total_ms} ms`;
+            const mLabel = (data.model_info && data.model_info.short_label) || currentModelId;
+            const hLabel = data.harness_enabled === false ? "⚡ 裸模型直连" : "🛡️ Harness ON";
+            const bonLabel = data.best_of_n_used ? "Best-of-3 优选 · " : "";
+            asst.meta.textContent = `${mLabel} · ${hLabel} · ${data.emotion_zh} · 首字 ${data.reply_ttft_ms} ms · ${bonLabel}${fullText.length}字 · 总计 ${data.total_ms} ms`;
             $("metricTtft").textContent = `${data.reply_ttft_ms} ms`;
+            if (data.session && data.session.hippocampus_stats && $("hippoStatsLabel")) {
+              const hs = data.session.hippocampus_stats;
+              $("hippoStatsLabel").textContent = `活跃:${hs.active_nodes} 废止:${hs.superseded_nodes} 遗忘:${(hs.forgotten_entities || []).length}`;
+            }
             if (data.guards) {
               const gp = $("guardPersona");
               gp.textContent = data.guards.persona_note;
@@ -367,7 +557,8 @@
               $("safetyLog").textContent = data.safety.reason + " · " + data.safety_notes.join("；");
             }
             if (data.safety && data.safety.crisis_card) {
-              appendCrisisCard(asst.wrap, data.safety.crisis_card);
+              appendCrisisCard(asst.wrap, data.safety.crisis_card, fullText);
+              openCrisisModal(data.safety.crisis_card, fullText);
             }
             if (data.session) {
               renderProfile(data.session.profile);
@@ -427,14 +618,17 @@
     });
   });
 
-  // Reset session
+  // Reset session (also rotate session_id so SQLite/memory cannot bleed)
   btnReset.addEventListener("click", async () => {
     if (sending) return;
+    closeCrisisModal();
     await fetch("/api/session/reset", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ session_id: sessionId }),
     }).catch(() => {});
+    sessionId = newSessionId();
+    $("sessionLabel").textContent = "会话: " + sessionId;
     chatMessages.innerHTML = "";
     appendMessage("assistant", "新对话已开启！之前的记录都已清空，现在想聊点什么呀？", "小暖 · 新会话");
     applyEmotionExpression("neutral", "平和待机");
@@ -465,4 +659,39 @@
     cockpitPane.classList.toggle("hidden", hide);
     btnToggleCockpit.classList.toggle("active", !hide);
   });
+
+  if (modelSelect) {
+    modelSelect.addEventListener("change", async () => {
+      currentModelId = modelSelect.value;
+      localStorage.setItem("companion_model_id", currentModelId);
+      syncModeUI();
+      const info = modelsCatalog[currentModelId];
+      if (info && !info.online && (currentModelId === "model_v1" || currentModelId === "qwen3_8b_base")) {
+        $("statusBadge").classList.add("warn");
+        $("statusText").textContent = `正在 GPU 1 热切换加载 ${info.short_label} (~25s)...`;
+        try {
+          await fetch("/api/models/activate", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ model_id: currentModelId }),
+          });
+        } catch {}
+      }
+      await checkHealth();
+    });
+  }
+  if (btnHarnessOn) {
+    btnHarnessOn.addEventListener("click", () => {
+      useHarness = true;
+      localStorage.setItem("companion_use_harness", "true");
+      syncModeUI();
+    });
+  }
+  if (btnHarnessOff) {
+    btnHarnessOff.addEventListener("click", () => {
+      useHarness = false;
+      localStorage.setItem("companion_use_harness", "false");
+      syncModeUI();
+    });
+  }
 })();
