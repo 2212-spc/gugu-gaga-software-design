@@ -214,12 +214,17 @@ function connect(){
  };
 }
 /** Render the V9 layers at a bounded pixel density. */
-function resize(){
+function resizeStage(){
  const scale=Math.min(stage.clientWidth*devicePixelRatio/1800,1.25);
+ if(actor.width===Math.round(1800*scale)&&actor.height===Math.round(1100*scale))return;
  for(const canvas of [water,actor,lights]){
   canvas.width=Math.round(1800*scale);canvas.height=Math.round(1100*scale);
  }
  for(const context of [reflection,brush])context.setTransform(scale,0,0,scale,0,0);
+}
+/** Repaint the static lake on viewport changes, independently of panel toggles. */
+function resize(){
+ resizeStage();
  backdrop(element("sky"));
 }
 /** Convert a pointer location to the V9 reference space. */
@@ -275,6 +280,7 @@ async function animate(){
  }
  requestAnimationFrame(frame);
 }
+new ResizeObserver(resizeStage).observe(stage);
 window.addEventListener("resize",()=>{resize();follow()});
 stage.onpointermove=event=>{
  const [left,top]=point(event);

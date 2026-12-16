@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'self' ws://127.0.0.1:* ws://localhost:*; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="icon" href="/lamp.svg"><title>栖光 · 湖畔夜话</title><link rel="stylesheet" href="/night.css?v=22"><link rel="stylesheet" href="/inspector.css?v=19"><link rel="stylesheet" href="/call.css?v=32"><link rel="stylesheet" href="/book.css?v=25"><link rel="stylesheet" href="/lake.css?v=32"></head>
+<link rel="icon" href="/lamp.svg"><title>栖光 · 湖畔夜话</title><link rel="stylesheet" href="/night.css?v=22"><link rel="stylesheet" href="/inspector.css?v=19"><link rel="stylesheet" href="/call.css?v=32"><link rel="stylesheet" href="/book.css?v=25"><link rel="stylesheet" href="/lake.css?v=32"><link rel="stylesheet" href="/lakeside.css?v=35"></head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
 <main id="stage" aria-label="栖光抱着星星灯坐在湖边"><canvas id="water"></canvas><canvas id="actor"></canvas><canvas id="lights"></canvas></main>
@@ -15,12 +15,12 @@
 <button id="monitor-toggle" aria-controls="inspector" aria-expanded="false" title="展开四层架构" aria-label="展开四层架构"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M15 4v16M6 13h2l1-4 2 6 1-2"/></svg><span>四层架构</span></button>
 <button type="button" id="call" aria-label="开启连续语音通话" aria-pressed="false" title="开启连续语音通话" disabled><svg viewBox="0 0 24 24"><path d="M5 3h3l2 5-2.6 2.5a15 15 0 0 0 6.1 6.1L16 14l5 2v3a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span>通话</span></button>
 </nav></header>
-<div class="status"><i></i><span id="state" role="status">正在连接</span></div>
 <div id="lake-tools" hidden aria-label="陪伴选项">
  <button id="still" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A9 9 0 0 1 10 3a9 9 0 1 0 10 11Z"/><path d="M17 4v5m-2.5-2.5h5"/></svg><span>安静陪伴</span></button>
  <button id="ambience"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6m4-10v14m5-16v18m5-15v12m4-9v6"/></svg><span>环境音</span></button>
  <button id="full" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg><span>全屏</span></button>
 </div>
+<div class="status"><i></i><span id="state" role="status">正在连接</span></div>
 <footer>
 <div id="lake-caption" hidden aria-live="polite"><small id="caption-name"></small><div id="caption-copy"></div></div>
 <div id="still-note" hidden><span>安静陪伴</span><div>不说话也没关系，我陪你坐一会儿。</div></div>
@@ -164,4 +164,4 @@
  <textarea id="draft" rows="3" aria-label="可修改的求助文字" maxlength="400"></textarea>
  <div class="lake-actions"><span id="copy-status" role="status">仅供复制，不会自动发送</span><button id="copy" class="bright">复制文字</button></div>
 </dialog>
-<script type="module" src="/chat.js?v=32"></script></body></html>
+<script type="module" src="/chat.js?v=33"></script></body></html>

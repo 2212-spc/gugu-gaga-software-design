@@ -1,0 +1,80 @@
+/* Size the conversation against the space left by the optional inspector. */
+
+@media (min-width:1080px) and (min-height:560px) {
+  body:not(.still, .in-call) {
+    container: lakeside / inline-size;
+    width: calc(100% - var(--offset));
+    --chat-width: min(45cqw, 850px);
+    --shore-margin: max(4.5cqw, (100cqw - 2040px) / 2);
+    --otter-x: calc(49cqw - var(--chat-width) / 2);
+  }
+}
+
+@media (min-width:1421px) and (max-width:1561px) {
+  body.observing .status { left: calc((100vw - var(--offset)) * .38); }
+}
+
+@container lakeside (min-width:1080px) and (min-width:120dvh) {
+  /* Keep the lamp, rock, reflections and pointer targets in one coordinate space. */
+  body #stage {
+    left: var(--otter-x);
+    top: 53dvh;
+    width: min(66cqw, 113dvh, 1670px);
+  }
+  /* With the inspector open, the moon stays at its original viewport position. */
+  body.observing #stage { top: 54dvh; width: min(66cqw, 100dvh, 1610px); }
+  body #notice {
+    left: var(--otter-x);
+    bottom: 5dvh;
+    max-width: 46cqw;
+    pointer-events: none;
+  }
+  body > footer, body.lake-faded > footer {
+    --chat-pad: clamp(15px, 1.4cqw, 26px);
+    inset: max(83px, 13.5dvh) calc(var(--offset) + var(--shore-margin)) 6.5dvh auto;
+    width: var(--chat-width);
+    padding: var(--chat-pad) var(--chat-pad) clamp(12px, 2dvh, 22px);
+    background: transparent;
+    pointer-events: auto;
+    transition: none;
+  }
+  /* Align all live states with the top navigation in the available chat area. */
+  body > .status {
+    display: flex;
+    top: calc(max(18px, 3.2dvh) + 22px);
+    left: 50cqw;
+    transform: translate(-50%, -50%);
+    color: #c1ebe4;
+    pointer-events: none;
+  }
+  body[data-state=busy] > .status { color: #ffdfaa; }
+  #feed, #composer, #support { width: 100%; }
+  #feed #messages { padding: 10px 5px; mask-image: linear-gradient(transparent,#000 10px); }
+  #feed #messages p:first-child { margin-top: 0; }
+  #feed #messages span { background-color: #10263ee0; backdrop-filter: none; }
+  #feed #messages .user span { background-color: #f9d499; }
+  #composer { background: linear-gradient(115deg,#203f5ec7,#132b49b5); }
+  #support { flex-wrap: wrap; border-radius: 18px; }
+  #support > div { margin-left: auto; }
+
+  /* The fullscreen controls and live captions stay clear of the transcript. */
+  body.immersed footer { inset-block-start: max(132px, 17dvh); }
+  body.immersed #stage { top: 48dvh; width: min(66cqw, 100dvh, 1610px); }
+  body.immersed footer #feed, body.immersed footer:has(#lake-caption:not([hidden])) #feed { pointer-events: auto; opacity: 1; transform: none; }
+  body.immersed footer #lake-caption, body.immersed:has(#support:not([hidden])) footer #lake-caption {
+    left: calc(var(--otter-x) - 100cqw + var(--shore-margin) + var(--chat-width));
+    transform: translateX(-50%);
+    width: min(49cqw, 680px);
+    bottom: -3.5dvh;
+    font-size: clamp(15px, 2dvh, 19px);
+    padding-block: 4px;
+  }
+  body.immersed #caption-copy { max-height: 9dvh; }
+  body.immersed #notice { bottom: auto; top: max(72px, 11dvh); }
+}
+
+/* Keep longer status text clear of the toolbar when the inspector is open. */
+@container lakeside (min-width:1080px) and (min-width:120dvh) and (max-width:1220px) {
+  body.observing #monitor-toggle { width: 44px; padding: 0; }
+  body.observing #monitor-toggle span { display: none; }
+}
